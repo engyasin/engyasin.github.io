@@ -5,3 +5,4 @@ output
 plugins/medium/medium.json
 **.svg
 .vscode
+images/mbrl/gif/**.png
