@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" viewport="0 0 400px 204px"><rect width="820" height="420" fill="white"/>
+<rect x="40" y="20" width="320" height="320" fill="white"/>
+<rect x="40" y="20" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="20" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="120" y="20" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="20" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="280" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="320" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="46" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="120" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="240" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="280" y="60" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="60" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="86" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="100" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="100" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="100" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="100" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="280" y="100" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="126" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="140" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="140" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="140" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="140" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="280" y="140" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="166" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="180" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="180" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="180" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="180" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="280" y="180" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="206" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="220" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="220" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="220" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="280" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="320" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="246" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="40" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="260" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="160" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="200" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="240" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="280" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="260" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="286" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="40" y="300" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="60.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="80" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="100.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="120" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="140.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="160" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="180.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="200" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="220.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="240" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<text x="260.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">1</text>
+<rect x="280" y="300" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="300.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="320" y="300" width="40" height="40" fill="white" stroke="#333" stroke-width="0.7"/>
+<text x="340.0" y="326" text-anchor="middle" font-size="16" fill="#333" font-family="monospace">0</text>
+<rect x="40" y="20" width="320" height="320" fill="none" stroke="black" stroke-width="3"/>
+<rect x="460" y="20" width="320" height="320" fill="white"/>
+<rect x="620" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="660" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="700" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="20" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="60" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="620" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="100" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="620" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="140" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="620" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="180" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="620" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="660" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="700" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="740" y="220" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="260" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="500" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="540" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="580" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="620" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="660" y="300" width="40" height="40" fill="cyan" stroke="#333" stroke-width="0.7"/>
+<rect x="460" y="20" width="320" height="320" fill="none" stroke="black" stroke-width="3"/>
+<path d="M479.6,80.8 Q481.9,42.5 520.0,40.3" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M520.0,40.3 Q565.9,39.2 560.3,80.8" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M520.0,40.3 Q599.5,27.9 715.0,83.1" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M479.6,80.8 L560.3,80.8" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M560.3,80.8 L715.0,83.1" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M560.3,80.8 Q561.4,120.3 599.5,120.3" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M599.5,120.3 Q601.8,67.3 715.0,83.1" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M715.0,83.1 L715.0,158.6" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M599.5,120.3 L599.5,159.7" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M599.5,159.7 L599.5,238.6" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M599.5,238.6 Q605.1,270.1 639.9,279.2" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M560.3,80.8 Q558.1,208.2 599.5,238.6" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M639.9,279.2 L724.0,279.2" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M724.0,279.2 Q759.8,279.2 759.8,318.6" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M479.6,80.8 L479.6,230.7" fill="none" stroke="black" stroke-width="1.8"/>
+<path d="M479.6,230.7 L479.6,316.3" fill="none" stroke="black" stroke-width="1.8"/>
+<circle cx="520.0" cy="40.3" r="8" fill="green"/>
+<circle cx="479.6" cy="80.8" r="8" fill="green"/>
+<circle cx="560.3" cy="80.8" r="8" fill="green"/>
+<circle cx="715.0" cy="83.1" r="8" fill="green"/>
+<circle cx="599.5" cy="120.3" r="8" fill="green"/>
+<circle cx="599.5" cy="159.7" r="8" fill="green"/>
+<circle cx="599.5" cy="238.6" r="8" fill="green"/>
+<circle cx="715.0" cy="158.6" r="8" fill="green"/>
+<circle cx="639.9" cy="279.2" r="8" fill="green"/>
+<circle cx="724.0" cy="279.2" r="8" fill="green"/>
+<circle cx="479.6" cy="230.7" r="8" fill="green"/>
+<circle cx="479.6" cy="316.3" r="8" fill="green"/>
+<circle cx="759.8" cy="318.6" r="8" fill="green"/>
+<text x="200" y="385" text-anchor="middle" font-size="24" fill="#004080" font-family="monospace">Occupancy Grid</text>
+<text x="620" y="385" text-anchor="middle" font-size="24" fill="#004080" font-family="monospace">Graph Map</text></svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" viewport="0 0 1280px 497px"><rect width="1080" height="420" fill="white"/>
+<g transform="translate(20,60)"><text x="165" y="-28" text-anchor="middle" font-size="24" font-family="monospace">Breadth First</text><text x="165" y="-4" text-anchor="middle" font-size="16" fill="blue" font-family="monospace">first-in, first-out</text>
+<line x1="60" y1="190" x2="25" y2="110" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="110" y2="120" stroke="red" stroke-width="4"/>
+<line x1="60" y1="190" x2="130" y2="215" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="60" y2="275" stroke="black" stroke-width="1.5"/>
+<line x1="25" y1="110" x2="60" y2="45" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="200" y2="165" stroke="red" stroke-width="4"/>
+<line x1="130" y1="215" x2="200" y2="165" stroke="black" stroke-width="1.5"/>
+<line x1="130" y1="215" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="275" x2="140" y2="290" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="45" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="185" y1="75" x2="265" y2="60" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="300" y2="150" stroke="red" stroke-width="4"/>
+<line x1="250" y1="240" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="265" y1="60" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="140" y1="290" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<circle cx="60" cy="190" r="16" fill="cyan" stroke="green" stroke-width="4"/>
+<text x="60" y="196" text-anchor="middle" font-size="16" font-family="monospace">1</text>
+<circle cx="25" cy="110" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="25" y="116" text-anchor="middle" font-size="16" font-family="monospace">2</text>
+<circle cx="110" cy="120" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="110" y="126" text-anchor="middle" font-size="16" font-family="monospace">3</text>
+<circle cx="130" cy="215" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="130" y="221" text-anchor="middle" font-size="16" font-family="monospace">4</text>
+<circle cx="60" cy="275" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="60" y="281" text-anchor="middle" font-size="16" font-family="monospace">5</text>
+<circle cx="60" cy="45" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="60" y="51" text-anchor="middle" font-size="16" font-family="monospace">6</text>
+<circle cx="185" cy="75" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="185" y="81" text-anchor="middle" font-size="16" font-family="monospace">7</text>
+<circle cx="200" cy="165" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="200" y="171" text-anchor="middle" font-size="16" font-family="monospace">8</text>
+<circle cx="140" cy="290" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="140" y="296" text-anchor="middle" font-size="16" font-family="monospace">10</text>
+<circle cx="250" cy="240" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="250" y="246" text-anchor="middle" font-size="16" font-family="monospace">9</text>
+<circle cx="265" cy="60" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="265" y="66" text-anchor="middle" font-size="16" font-family="monospace">11</text>
+<circle cx="300" cy="150" r="16" fill="cyan" stroke="blue" stroke-width="4"/>
+<text x="300" y="156" text-anchor="middle" font-size="16" font-family="monospace">12</text>
+<text x="60" y="224" text-anchor="middle" font-size="15" fill="green" font-family="monospace"/><text x="22" y="196" text-anchor="middle" font-size="15" fill="green" font-family="monospace">start</text><text x="322" y="188" text-anchor="middle" font-size="15" fill="blue" font-family="monospace">goal</text><text x="165" y="342" text-anchor="middle" font-size="16" font-family="monospace">12 nodes visited, path cost 288</text></g>
+<g transform="translate(375,60)"><text x="165" y="-28" text-anchor="middle" font-size="24" font-family="monospace">Uniform Cost</text><text x="165" y="-4" text-anchor="middle" font-size="16" fill="blue" font-family="monospace">min g(v)</text>
+<line x1="60" y1="190" x2="25" y2="110" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="110" y2="120" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="130" y2="215" stroke="red" stroke-width="4"/>
+<line x1="60" y1="190" x2="60" y2="275" stroke="black" stroke-width="1.5"/>
+<line x1="25" y1="110" x2="60" y2="45" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="200" y2="165" stroke="black" stroke-width="1.5"/>
+<line x1="130" y1="215" x2="200" y2="165" stroke="red" stroke-width="4"/>
+<line x1="130" y1="215" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="275" x2="140" y2="290" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="45" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="185" y1="75" x2="265" y2="60" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="300" y2="150" stroke="red" stroke-width="4"/>
+<line x1="250" y1="240" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="265" y1="60" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="140" y1="290" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<circle cx="60" cy="190" r="16" fill="cyan" stroke="green" stroke-width="4"/>
+<text x="60" y="196" text-anchor="middle" font-size="16" font-family="monospace">1</text>
+<circle cx="25" cy="110" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="25" y="116" text-anchor="middle" font-size="16" font-family="monospace">5</text>
+<circle cx="110" cy="120" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="110" y="126" text-anchor="middle" font-size="16" font-family="monospace">4</text>
+<circle cx="130" cy="215" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="130" y="221" text-anchor="middle" font-size="16" font-family="monospace">2</text>
+<circle cx="60" cy="275" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="60" y="281" text-anchor="middle" font-size="16" font-family="monospace">3</text>
+<circle cx="60" cy="45" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="60" y="51" text-anchor="middle" font-size="16" font-family="monospace">7</text>
+<circle cx="185" cy="75" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="185" y="81" text-anchor="middle" font-size="16" font-family="monospace">9</text>
+<circle cx="200" cy="165" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="200" y="171" text-anchor="middle" font-size="16" font-family="monospace">6</text>
+<circle cx="140" cy="290" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="140" y="296" text-anchor="middle" font-size="16" font-family="monospace">8</text>
+<circle cx="250" cy="240" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="250" y="246" text-anchor="middle" font-size="16" font-family="monospace">10</text>
+<circle cx="265" cy="60" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="265" y="66" text-anchor="middle" font-size="16" font-family="monospace">11</text>
+<circle cx="300" cy="150" r="16" fill="cyan" stroke="blue" stroke-width="4"/>
+<text x="300" y="156" text-anchor="middle" font-size="16" font-family="monospace">12</text>
+<text x="60" y="224" text-anchor="middle" font-size="15" fill="green" font-family="monospace"/><text x="22" y="196" text-anchor="middle" font-size="15" fill="green" font-family="monospace">start</text><text x="322" y="188" text-anchor="middle" font-size="15" fill="blue" font-family="monospace">goal</text><text x="165" y="342" text-anchor="middle" font-size="16" font-family="monospace">12 nodes visited, path cost 261</text></g>
+<g transform="translate(730,60)"><text x="165" y="-28" text-anchor="middle" font-size="24" font-family="monospace">A*</text><text x="165" y="-4" text-anchor="middle" font-size="16" fill="blue" font-family="monospace">min g(v) + h(v)</text>
+<line x1="60" y1="190" x2="25" y2="110" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="110" y2="120" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="190" x2="130" y2="215" stroke="red" stroke-width="4"/>
+<line x1="60" y1="190" x2="60" y2="275" stroke="black" stroke-width="1.5"/>
+<line x1="25" y1="110" x2="60" y2="45" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="110" y1="120" x2="200" y2="165" stroke="black" stroke-width="1.5"/>
+<line x1="130" y1="215" x2="200" y2="165" stroke="red" stroke-width="4"/>
+<line x1="130" y1="215" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="275" x2="140" y2="290" stroke="black" stroke-width="1.5"/>
+<line x1="60" y1="45" x2="185" y2="75" stroke="black" stroke-width="1.5"/>
+<line x1="185" y1="75" x2="265" y2="60" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<line x1="200" y1="165" x2="300" y2="150" stroke="red" stroke-width="4"/>
+<line x1="250" y1="240" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="265" y1="60" x2="300" y2="150" stroke="black" stroke-width="1.5"/>
+<line x1="140" y1="290" x2="250" y2="240" stroke="black" stroke-width="1.5"/>
+<circle cx="60" cy="190" r="16" fill="cyan" stroke="green" stroke-width="4"/>
+<text x="60" y="196" text-anchor="middle" font-size="16" font-family="monospace">1</text>
+<circle cx="25" cy="110" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="110" cy="120" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="130" cy="215" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="130" y="221" text-anchor="middle" font-size="16" font-family="monospace">2</text>
+<circle cx="60" cy="275" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="60" cy="45" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="185" cy="75" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="200" cy="165" r="16" fill="cyan" stroke="black" stroke-width="1.5"/>
+<text x="200" y="171" text-anchor="middle" font-size="16" font-family="monospace">3</text>
+<circle cx="140" cy="290" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="250" cy="240" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="265" cy="60" r="16" fill="white" stroke="black" stroke-width="1.5"/>
+<circle cx="300" cy="150" r="16" fill="cyan" stroke="blue" stroke-width="4"/>
+<text x="300" y="156" text-anchor="middle" font-size="16" font-family="monospace">4</text>
+<text x="60" y="224" text-anchor="middle" font-size="15" fill="green" font-family="monospace"/><text x="22" y="196" text-anchor="middle" font-size="15" fill="green" font-family="monospace">start</text><text x="322" y="188" text-anchor="middle" font-size="15" fill="blue" font-family="monospace">goal</text><text x="165" y="342" text-anchor="middle" font-size="16" font-family="monospace">4 nodes visited, path cost 261</text></g></svg>

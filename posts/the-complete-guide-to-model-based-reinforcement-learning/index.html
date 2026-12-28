@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Complete Guide to Model-based Reinforcement Learning | Robot Learning by Example</title>
+<title>The Algorithmic Landscape of Model-Based Reinforcement Learning | Robot Learning by Example</title>
 <link href="../../assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
 <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
 <meta name="theme-color" content="#5670d4">
@@ -27,11 +27,11 @@
         </script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <link rel="stylesheet" type="text/css" href="../../assets/css/custom.css">
 <meta name="author" content="Yasin Yousif">
-<meta name="robots" content="noindex">
+<link rel="prev" href="../a-8-months-study-plan-to-prepare-for-robot-learning-engineer-position/" title="Skill-Set and Study Plan for Robot Learning Career" type="text/html">
 <meta property="og:site_name" content="Robot Learning by Example">
-<meta property="og:title" content="The Complete Guide to Model-based Reinforcement Learning">
+<meta property="og:title" content="The Algorithmic Landscape of Model-Based Reinforcement Learning">
 <meta property="og:url" content="https://engyasin.github.io/posts/the-complete-guide-to-model-based-reinforcement-learning/">
-<meta property="og:description" content="For any physically-intelligent mobile robot that operates autonomously in the real world, successful navigation is a critical capability. This requirement of the topic is also highly relevant across v">
+<meta property="og:description" content="Sequential Decision Making is the kind of problem formulation that is concerned with finding the best ordered set of commands (the term in optimal control) or actions (as called in Reinforcement Learn">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-07-06T09:58:19+02:00">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.10.2/dist/katex.min.css" integrity="sha384-yFRtMMDnQtDRO8rLpMIKrtPCD5jdktao2TV19YiZYWMDkUR5GQZR/NOVTdquEx1j" crossorigin="anonymous">
@@ -103,7 +103,7 @@
         
         
         
-<article class="post-text h-entry hentry postpage" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title" itemprop="headline name"><a href="." class="u-url">The Complete Guide to Model-based Reinforcement Learning</a></h1>
+<article class="post-text h-entry hentry postpage" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title" itemprop="headline name"><a href="." class="u-url">The Algorithmic Landscape of Model-Based Reinforcement Learning</a></h1>
 
         <div class="metadata">
             <p class="byline author vcard p-author h-card"><span class="byline-name fn p-name" itemprop="author">
@@ -121,30 +121,1021 @@
 
     </header><div class="e-content entry-content" itemprop="articleBody text">
     <center>
-<br><img width="100%" src="../../images/ros2starter/Bug2.gif"><br>
+<br><img width="100%" src="../../images/mbrl/flowmbrl.png"><br>
 </center>
 
 <p style="font-size:0.8em">
+Sequential Decision Making is the kind of problem formulation that is concerned with finding the best ordered set of commands (the term in optimal control) or actions (as called in Reinforcement Learning) to transfer a system state (composed of both environment and actor states) into a desired location in the given state space. This can be very suitable to problems such as balancing a stick on a cart, maximizing profit of ads placement, or stabilizing a mass-spring-damper system. Markov decision processes (MDPs) are one kind of sequential decision making problems that obey the Markov property (the next state is only dependent on the current state and not earlier state history). In an MDP the optimal behaviour (policy) can be either learned with Reinforcement Learning (based on interactions) or planned (based on environment models); combining both approaches of RL and Planning is one definition of MBRL.
+</p>
 
-
-For any physically-intelligent mobile robot that operates autonomously in the real world, successful navigation is a critical capability. This requirement of the topic is also highly relevant across various sectors, including logistics, autonomous driving, and search-and-rescue applications. Furthermore, advanced robotic tasks, such as object manipulation, often depend on the foundational stability provided by accurate navigation. While the specific solution approach must adapt to environmental parameters (such as indoor/outdoor or known/unknown maps), all effective systems fundamentally rely on robust path planning. Based upon the foundational concepts of robotics, such as planning methods (Bug1 and Bug2), this guide provides a comprehensive, yet accessible, depiction of mobile robotics with a demonstrated 2D example. Using the popular ROS2 framework and C++, we will explore the core ideas needed to manage basic wheeled robot navigation in a simulated 2D environment to reach a goal while avoiding obstacles, explaining the theory as well as the code.
-
+<p style="font-size:0.8em">
+In this extensive post (in two parts), we will review, categorize and contrast the prominent methods in the large field of MBRL. Different interesting stories will be told. Two different academic fields (Reinforcement Learning (part one) and Optimal Control (part two)) will be connected by their different roles and different terminology for the same concepts. Also Math will not be spared here, but just enough so you can reimplement the methods. In part two, we will provide a final code example for a path planning enhanced with MPC, A*, and RL for illustration.
 </p>
 
 <!--END_TEASER -->
 
-<h2 id="formulation">Formulation</h2>
-<h2 id="dyna">Dyna</h2>
-<h3 id="code-example">Code Example</h3>
-<h3 id="results">Results</h3>
-<h2 id="monte-carlo-tree-search">Monte Carlo Tree Search</h2>
-<h2 id="model-predictive-controller">Model Predictive Controller</h2>
-<h2 id="lqr">LQR</h2>
-<h2 id="final-results">Final Results</h2>
-<h3 id="when-to-use-each">When to use each</h3>
-<h3 id="advantages-and-disadvantages">Advantages and disadvantages</h3>
+<p class="more"><a href="https://www.rlbyexample.net/posts/the-complete-guide-to-model-based-reinforcement-learning/">Read more ..</a></p>
+
+<p><strong>Call for action</strong></p>
+<p>If you find the post helpful, consider clapping for it, sharing it on your social media, or writing your feedback below. Also we can surely connect here: <a href="https://github.com/engyasin">Github</a> | <a href="https://www.linkedin.com/in/engyasinyousif/?originalSubdomain=de">LinkedIn</a> | <a href="https://x.com/YasinYousif001">X</a></p>
+<hr>
+<p><strong>Table of Contents</strong></p>
+<hr>
+<div class="toc">
+<ul>
+<li>
+<a href="#part-one-reinforcement-learning">Part One: Reinforcement Learning</a><ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#main-branches-of-mbrl">Main Branches of MBRL</a></li>
+<li><a href="#the-world-model-in-mbrl">The World Model in MBRL</a></li>
+<li><a href="#the-price-of-a-learned-model">The Price of a Learned Model</a></li>
+<li>
+<a href="#mbrl-main-methods">MBRL Main Methods</a><ul>
+<li><a href="#dynamic-programming">Dynamic Programming</a></li>
+<li>
+<a href="#dyna-integrated-planning-acting-and-learning">DYNA: Integrated Planning, Acting, and Learning</a><ul>
+<li><a href="#dyna-q">Dyna-Q+</a></li>
+<li><a href="#prioritized-sweeping">Prioritized Sweeping</a></li>
+</ul>
+</li>
+<li><a href="#mcts">MCTS</a></li>
+<li>
+<a href="#go-game-policies">GO Game Policies</a><ul>
+<li><a href="#alpha-go">Alpha GO</a></li>
+<li><a href="#alpha-go-zero">Alpha GO Zero</a></li>
+<li><a href="#alpha-zero">Alpha Zero</a></li>
+<li><a href="#mu-zero">Mu Zero</a></li>
+</ul>
+</li>
+<li><a href="#learning-the-dynamics-directly">Learning the Dynamics Directly</a></li>
+</ul>
+</li>
+<li><a href="#wrapping-up-part-one">Wrapping Up Part One</a></li>
+</ul>
+</li>
+<li>
+<a href="#part-two-optimal-control">Part Two: Optimal Control</a><ul>
+<li><a href="#optimal-control-formulation">Optimal Control Formulation</a></li>
+<li><a href="#mpc-model-predictive-control">MPC (Model Predictive Control)</a></li>
+<li>
+<a href="#lqr-linear-quadratic-regulator">LQR: Linear Quadratic Regulator</a><ul>
+<li><a href="#non-linear-systems">Non-linear Systems</a></li>
+</ul>
+</li>
+<li><a href="#pid-proportional-integral-derivative-controller">PID: Proportional - Integral - Derivative Controller</a></li>
+<li>
+<a href="#heuristic-search-methods">Heuristic Search Methods</a><ul>
+<li><a href="#a-heuristic-search">A* (Heuristic Search)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="#practical-example-robot-path-planning">Practical Example: Robot Path Planning</a><ul>
+<li><a href="#difference-between-navigation-and-planning">Difference between Navigation and Planning</a></li>
+<li>
+<a href="#reactive-navigation">Reactive Navigation</a><ul>
+<li><a href="#braitenberg-vehicles">Braitenberg Vehicles</a></li>
+<li><a href="#simple-automata">Simple Automata</a></li>
+</ul>
+</li>
+<li>
+<a href="#map-based-planning">Map-based Planning</a><ul>
+<li>
+<a href="#graph-based">Graph-based</a><ul>
+<li><a href="#breadth-first-search">Breadth First Search</a></li>
+<li><a href="#uniform-cost-search-ucs">Uniform Cost Search (UCS)</a></li>
+<li><a href="#ad">A*/D*</a></li>
+</ul>
+</li>
+<li><a href="#occupancy-grid">Occupancy Grid</a></li>
+<li><a href="#distance-map-cost-map">Distance Map (Cost Map)</a></li>
+<li>
+<a href="#roadmap-planning">Roadmap Planning</a><ul>
+<li><a href="#prm-probabilistic-methods">PRM (Probabilistic Methods)</a></li>
+<li><a href="#drivable-paths-based-on-the-motion-model-of-the-vehicle">Drivable Paths Based on the Motion Model of the Vehicle</a></li>
+<li><a href="#planning-in-configuration-space-with-rapidly-exploring-random-trees-rrt">Planning in Configuration Space with Rapidly-exploring Random Trees (RRT)</a></li>
+<li><a href="#curvature-polynomial">Curvature Polynomial</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="#the-example">The Example</a><ul>
+<li><a href="#the-environment">The environment</a></li>
+<li><a href="#the-baseline-state-lattice-a-path-follower">The baseline: state lattice + A* + path follower</a></li>
+<li><a href="#the-rl-framework">The RL framework</a></li>
+<li>
+<a href="#results">Results</a><ul>
+<li><a href="#testing-worn-wheel-bias">Testing worn wheel bias</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#final-conclusion">Final Conclusion</a></li>
+<li><a href="#deep-into-references">Deep into References</a></li>
+<li><a href="#references">References</a></li>
+</ul>
+</div>
+<hr>
+<h2 id="part-one-reinforcement-learning">Part One: Reinforcement Learning</h2>
+<h3 id="introduction">Introduction</h3>
+<p>Three months have passed since my last post. In this period, I tried to cover as much as I can about the topics and concepts of MBRL, reading and summarizing more than 10 books and papers, including the very good chapters on Murphy [1] and Sutton [2] on the topic. It is clear to me that MBRL is a huge and loose field, which is an indicator of an immature under-construction field. However, what has been built so far in it is still fascinating, starting from path planning graph-based methods and analytical controllers of physical systems to Monte Carlo Tree Search (MCTS) that has beaten human Master GO Players, through which the concepts and definitions of MBRL were re-examined and shaped gradually, allowing many other studies and experiments for applications in new fields, such as robotics or urban traffic. Now the hard part of it: drawing the full big picture that is both accurate and detailed, and filling the gap in the online guides for this interesting yet often overlooked field.</p>
+<p>The kind of problems that RL solves is characterized by its interactive nature and the rarity or the lack of ground truth data. However, what people have been doing mostly in RL is utilizing a safe contained environment in order to try a huge number of possible policies, reaching eventually an optimal model. This has the advantage of avoiding the cost or risk of testing in the real deployment environment.</p>
+<p>However, a main cost in terms of accuracy has to be paid here in return, namely, the approximation errors of replacing the real environment with a simulated one.</p>
+<h3 id="main-branches-of-mbrl">Main Branches of MBRL</h3>
+<p>This process of training the model in simulation, then using the trained model in reality is known also as <strong>background planning</strong>. It is state-independent and learns optimally to react in any given state of the state space.</p>
+<p>The other branch of model-based RL is <strong>online or decision time planning</strong>, where the model <em>searches</em> in real time for the best possible actions, by doing many different runs in the simulator. The advantage here for the model is seeing the consequences of its actions in the long run or for the full time horizon into the future, ultimately maximizing its final payoff. Additionally, the learned value or policy models here will be specific for that special state. The disadvantage, as you may have guessed, is the need for fast computational performance in order to search fast in real time.</p>
+<p>This last formulation of planning sounds very similar to what humans do when faced with some interactive situation: they <em>imagine</em> in real time what can be the outcome of taking different types of actions. This imagination process requires a simulated world model in the human brain to predict the long-term response of any given action.</p>
+<p>Practically, in decision-time planning methods the training is always started from the current real-world state, and so the trained policy $\pi_{s_0}$ and value $V_{s_0}$ models will be valid only for the current state $s_0$. Therefore, many methods retrain these models from scratch at each new step, so they are common where real-time performance is not an issue. Mixing background and decision time planning methods is also possible in the literature (as in Alpha Go methods).</p>
+<p>Under these two categories of planning, all the model-based RL methods can be viewed. Of course, there are methods that combine or mix between these two variants, or even with model-free RL (by learning from the real world as well), and this has in fact led to a plethora of methods for different problems in the literature [3]. But we can clearly see that Model-based RL is the most general formulation of interactive learning, where trying to learn the world model beside the policy model expands the formulation of the sequential decision making problems, leveraging more efficient learning approaches for faster and more accurate learning than to directly interact with the real world model as in model-free RL.</p>
+<p>Additionally, we can categorize MBRL methods according to their used World model, namely either learned (from data) or designed (by calibration). Figure 1 below illustrates these categorizations with examples.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/diagrammbrl.svg"><br>
+Figure 1: The two categorizations of Model-Based Reinforcement Learning. By the moment of planning — online planning (exploring multiple paths in simulation: MCTS, A*, Model Predictive Control) versus background planning (learning a policy from simulated trajectories: self-play board games) — and by the origin of the world model — learned (Dyna, Mu Zero) versus designed (LQR, Alpha Zero). Model-free RL, which learns the policy from deployment-time (real) trajectories, is shown for contrast.
+</center>
+
+<p>Note that these two axes are independent: the time of planning and the origin of the world model can be combined freely, and a third axis — the <em>form</em> the model takes — is the subject of the next section.</p>
+<p>From this brief overview, we can note that MBRL is not just another branch of RL, it is actually the more unifying frame where the form of the world model is part of the definition.</p>
+<blockquote>
+<p>Note: What distinguishes model-free Reinforcement Learning is that the training environment is the same as the deployment environment, where we can afford to interact (sometimes randomly) many times within it.</p>
+</blockquote>
+<p><strong>Think about it:</strong> In Chess or GO (another board game), we have a huge state space. You can try to use a simulated chess board with all the rules encoded (world model), and train model-free RL models with DQN or PPO, and you may be able to generate very good players. However, esp. in harder games like GO, utilizing planning (both background and online) has shown much better results. The reason for that is the huge state space where model-free RL alone will still struggle to learn and explore intelligently. What MBRL methods like MCTS or Alpha-Go offer is <strong>smart search</strong>, which makes it easier for the RL to learn and also more efficient to search by RL guidance. In that regard, the MBRL is learning the game value model, or sometimes the actual game model as in <strong>Mu Zero</strong>.</p>
+<h3 id="the-world-model-in-mbrl">The World Model in MBRL</h3>
+<p>The importance of a world model (or environment model) is enabling the possibility of long-term planning by testing many possible trajectories beforehand (based on the actual current and past states) without the risk of taking unexplored actions in reality.</p>
+<p>Real Examples utilizing MBRL:</p>
+<ul>
+<li>Opponent modeling in traffic situations (for self-driving cars)</li>
+<li>Mastering the game of GO (a board game with huge action space)</li>
+<li>Controlling robotic arms by training on a learned model</li>
+</ul>
+<p>Advantages of MBRL:</p>
+<ul>
+<li>Fewer interactions with the real world are needed (than model-free RL)</li>
+<li>Adapting to changing rewards and dynamics</li>
+</ul>
+<p>The world model in MBRL contains mainly:</p>
+<p>$$
+\begin{gathered}
+\text{Transition \&amp; Reward functions} \cr
+\left[ \quad
+\begin{aligned}
+s_{t+1} &amp;= f_s(s_t,a_t): S \times A \rightarrow S \cr
+r_{t+1} &amp;= f_r(s_t,a_t,s_{t+1}):  S \times A \times S \rightarrow \mathbb{R}
+\end{aligned}
+\right.
+\end{gathered}
+$$</p>
+<p>But can also include:</p>
+<p>$$
+\left[ \quad
+\begin{aligned}
+a_t &amp;= f_s^{\ast}(s_t,s_{t+1}) \quad \rightarrow \quad \text{(a reverse model: inferring action from transition)} \cr
+d_{ij} &amp;= f_a(s_i,s_j) \quad \rightarrow \quad \text{(a distance function: cost between two states)} \cr
+G_t &amp;= Q_{\pi}(s_t,a_t) \quad \rightarrow \quad \text{(a return function: payoff value for entire game)}
+\end{aligned}
+\right.
+$$</p>
+<p>All these functions represent the result of learning the actual world model, which will be used later for <em>simulating and imagining</em> the play for a given agent policy. They can be either <strong>parametric</strong> (as in Neural networks or hand-designed physical models) or <strong>non-parametric</strong> such as Gaussian Mixture models or Decision Trees, as summarized in Figure 2.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/modelstypes.svg"><br>
+Figure 2: Types of world models used in MBRL. Parametric models (e.g. a hand-designed physical model such as the bicycle model, or a neural network) carry a fixed set of parameters, while non-parametric models (e.g. Gaussian Mixture Models or Decision Trees) grow their structure with the data.
+</center>
+
+<p>Lastly, it is worth mentioning that some parametric world models are learned in a latent space instead of the actual state space, esp. when the space contains 2D image data. So the transition and reward models depend on a latent variable $l_t = Encoder(s_t)$ instead of the state. A famous example of that is <strong>Mu Zero</strong>, as we will see below.</p>
+<h3 id="the-price-of-a-learned-model">The Price of a Learned Model</h3>
+<p>Everything above assumes the world model is worth planning in. It usually is not, for very long. A learned transition function is fitted on <em>one-step</em> errors, but planning uses it in a loop, feeding its own output back in as its next input. Whatever error the model makes at step one becomes part of the input at step two, and the states the rollout visits drift steadily away from anything in the training data. Model error therefore <strong>compounds with the planning horizon</strong>.</p>
+<p>Worse, the planner is not a neutral consumer of the model. It actively searches for the highest-return trajectory it can find, and the highest-return trajectory is very often one that exploits a place where the model is <em>wrong</em> — a region the data never covered, where the model happily promises a reward the real environment will not pay. A stronger optimizer makes this worse, not better.</p>
+<p>That single fact explains most of the design decisions in modern MBRL:</p>
+<ul>
+<li>
+<strong>Keep the rollouts short.</strong> Rather than imagining whole episodes, branch a handful of steps off states the agent has actually visited, so the model is only ever asked to extrapolate a little.</li>
+<li>
+<strong>Model the uncertainty, not just the mean.</strong> Train an ensemble of dynamics models (or a probabilistic one) and let the disagreement between them stand in for "we do not know it here", then plan against that spread instead of against a single confident prediction.</li>
+<li>
+<strong>Replan at every step.</strong> Compute a whole plan, execute only its first action, throw the rest away and replan from the new real state. This is exactly what Model Predictive Control does, and it is a large part of why decision-time planning is more robust than trusting one long rollout.</li>
+</ul>
+<p>Figure 3 sketches the situation.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/modelerror.png"><br>
+Figure 3: Model error compounds with the planning horizon. The model and the real environment agree near $s_0$, so a short rollout is informative; a few steps later the predicted trajectory has drifted far enough that the planner is optimising a trajectory the real environment will never produce. The shaded band is the disagreement across an ensemble of models, which is the usual stand-in for "the model does not know here". Generated with AI by author.
+</center>
+
+<h3 id="mbrl-main-methods">MBRL Main Methods</h3>
+<p>In the following we will go over the main types of models that are seen as MBRL in the literature. The math formulations and implementation notes will be discussed as well. All these methods can be seen in the figures above (the cover image and the branches in Figure 1), as they represent different combinations and ordering of Online and Background Planning, or of Planning and Model-free Learning. The order of listing the methods follows generally the historical timeline of their proposal date, with two groups kept together rather than split by date: the MCTS methods for learning board games, which it is fitting to view in sequence, and the continuous-control methods at the end, which share a problem setting rather than a decade.</p>
+<h4 id="dynamic-programming">Dynamic Programming</h4>
+<p>As we saw in the <a href="https://medium.com/gitconnected/the-reinforcement-learning-algorithmic-landscape-577ade2cc485">previous post (on RL)</a>, the main relation that allows learning in DQN is called the "Bellman Equation". In this equation, the relationship between the reward value of the current $(s,a)$: state-action pair and the future estimated optimal value of the next state $V(s_{t+1})$ from one side, and the optimal value of that pair of $(s,a)$ from the other, is established. In dynamic programming, we sweep the entire state space (represented by a tree) multiple times, then use the estimated returns to infer the state-action value (also called Q-function) which helps choosing the best action in any state in the game/system.</p>
+<p>Inferring the $Q$ function in this way is called <strong>value-iteration</strong> methods. However, there is another way to use these sweeps, namely with the <strong>policy-iteration</strong> methods.</p>
+<p>So Dynamic Programming can be seen as a <em>full search</em> algorithm too, but for learning the optimal value function (it is worth noting that Bellman and policy-iteration equations are conditioned on a given policy, and should be true for the optimal one, so applying them iteratively should let the policy model approximate that optimal model.)</p>
+<p>Therefore, it is an essential part of model-based reinforcement learning, as estimating the value functions is part of learning both the policy as well as the world model. It is also the strictest model-based method of all: a DP sweep needs the transition and reward functions in closed form, since it averages over <em>every</em> successor state rather than sampling one. Every method that follows is, in one way or another, a way of relaxing that requirement.</p>
+<h4 id="dyna-integrated-planning-acting-and-learning">DYNA: Integrated Planning, Acting, and Learning</h4>
+<p>Dyna is the algorithm proposed by Sutton in his RL book [2]; the name goes back to his 1990 architecture for approximating <strong>dyna</strong>mic programming, and the learning here is indeed dynamic for both the environment and the policy models. Basically, as Figure 4 shows, where it is broken into ordered steps in Figure 5 too, it follows all the arrow operations:</p>
+<ul>
+<li>It trains $\pi$ both from real and simulated trajectories (that's why it is actually considered a mixed approach of model-free and model-based learning).</li>
+<li>It trains both a world model and a policy model in parallel and iteratively</li>
+</ul>
+<p>The general framework for Dyna follows the following logic:</p>
+<ul>
+<li>The agent starts by interacting with the real environment to give experiences using its current policy $\pi$ or value $V(s)$ models.</li>
+<li>These experiences are utilized to train all of the world, policy and value models, for example using DQN algorithms (this is called <strong>Direct RL</strong>).</li>
+<li>Lastly the agent interacts with the learned world model, and updates its policy from the resulting rollouts (this is called <strong>Indirect RL</strong>).</li>
+</ul>
+<p>In Sutton's book, Dyna trains the agent first on real trajectories, namely updating its Q-model (in that case it is called Dyna-Q):</p>
+<p>$$Q_{new} \leftarrow Q_{old} + \alpha \left[R + \gamma \max_{a'} Q(s',a')-Q_{old}\right]$$</p>
+<p>Then for multiple times using the "imagined" rollouts, which is basically the planning phase. The learned model in that formulation was purely a buffer of the past recorded trajectories, but of course a learned parametric model can be used instead, as in the Mu Zero paper [4].</p>
+<p>This alternating between the two modes of training reduces the needed number of interactions with the real world. Finally, we note from this that Dyna is a hybrid model-free and model-based method, where it uses background planning (not at decision time) for its model-based learning part.</p>
+<h5 id="dyna-q">Dyna-Q+</h5>
+<p>If the environment is changing with time, then Dyna-Q would suffer from slow adaptation to these changes; that's why Dyna-Q+ was proposed: by adding an additional reward term to encourage visiting the under-explored states. In this manner, the models will learn the changes faster, as they keep checking on old states that may have changed.</p>
+<h5 id="prioritized-sweeping">Prioritized Sweeping</h5>
+<p>In this variant, the Q-model updating rule samples selectively by prioritizing the transition tuples $(s,a,s',r)$ of the highest possible change for the value of $Q$, namely:</p>
+<p>$$ \left| R + \gamma \max_{a'} Q(s',a')-Q_{old} \right| $$</p>
+<p>The queue is then worked backwards: whenever a state's value changes appreciably, it is its <em>predecessors</em> that get pushed onto it — that backward sweep is what the name refers to. In this way, the updates for $Q$ will be more informative and lead to faster learning.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/flowmbrl.svg"><br>
+Figure 4: The full MBRL (Dyna) loop. Acting (online) produces real trajectories from the real world environment; those trajectories both train the agent's policy and value models directly (Direct Learning) and update the learned world environment. Planning (offline) then generates simulated trajectories from that learned model, which train the same policy and value models indirectly (Indirect Learning). The agent holds a Policy and a Value head tied together by the Bellman Equation.
+</center>
+
+<center>
+<br><img width="100%" src="../../images/mbrl/oderedflowmbrl.svg"><br>
+Figure 5: The same loop unrolled into its ordered steps. (1) Background planning: interacting for several episodes in simulation and learning the policy and value models from those interactions, exactly as in model-free RL. (2) Acting for one step: $a_n = \pi(s_n)$ is applied to the real environment, which returns $s_{n+1}$. (3) Online planning from the current state: multiple paths are tested in the learned model (as in Monte Carlo Search or Model Predictive Control) and the first action of the highest-payoff trajectory is returned — the trained policy alone can be used, but in practice online planning gives better actions. (3-1) Updating the world model: the collected real trajectories $(s, s', a, r)$ are optionally used to refine the learned world environment.
+</center>
+
+<h4 id="mcts">MCTS</h4>
+<p>Monte Carlo Tree Search is a strong search algorithm (the algorithm and the term are due to Coulom in 2006 [5], while the UCB-based selection rule shown below — UCT — was introduced by Kocsis &amp; Szepesvári in the same year [6]) that was able to outperform pure supervised learning or reinforcement learning models for board games, most notably GO. It was also used in other domains like Planning, Control and Scheduling. Its main points of strength can be summarized as follows:</p>
+<ul>
+<li>
+<strong>Balanced exploration and exploitation:</strong> for many states, which helps finding edgy policies, hard to find with other learning or searching methods</li>
+<li>
+<strong>Rollout-based estimation</strong> of state values: By playing the game to the end with a random policy for a large number of times starting from a given state, the <strong>win-rate</strong> gives an accurate estimation (following the law of large numbers) of the expected return for that state under that random rollout policy — not under optimal play. This process is known as <strong>Monte Carlo Simulation</strong>.</li>
+</ul>
+<p>As the name suggests, MCTS represents the game as a tree where nodes are the states and edges are the state-action pairs. Basically in MCTS we have two stages for searching: first the <strong>selection stage</strong>, where we use a selection policy (usually the <em>Upper Confidence Bounds Policy</em> — shown in Figure 6) which is run on the known part of the game tree. Second is the <strong>simulation stage</strong>, where we use a random policy starting from a leaf node (of the known part of the tree) to run many rollouts, estimating in the process the expected return for that node and all of its direct children, as well as updating the expected return for all the parent nodes on the previous path. At the end we add the children nodes to the known part of the tree, as shown in Figures 6 and 7. We note here that the more depth we have for the known part of the tree, the more accurate the estimation of the $Q$ or $V$ values for the nodes will get. Additionally, as you may have guessed it, following the edges of the highest value in the tree represents the most updated version of the policy.</p>
+<p>MCTS is considered an on-going (or anytime) learning strategy, where we can learn either at training time or at decision time (both background and decision time planning). It also requires the game model, so it is a model-based method. However, you may still have some questions; below we will mention the rest of the unclarified points, to complete the picture:</p>
+<p><strong>Q: If I'm training a model as a chess-player, I would need an opponent model in order to advance the game. What kind of model is that in MCTS?</strong></p>
+<p><strong>A: Certainly. In some works, like Alpha-Go, a self-play methodology is used, where the MCTS plays against itself, so it runs the two players sequentially using the same tree selection policy for the selection stage and random policies for the random part.</strong></p>
+<p><strong>Q: Is MCTS used for background planning or online planning (during a real game)? Or both?</strong></p>
+<p><strong>A: By running MCTS from scratch on the standard initial position of the chess game (for example), you get a tree that can play any game, but weak with advanced steps, where the tree sub-branches get very large. By running MCTS for every given state of the game, based on the opponent responses, you get a focused search on that state, but will need some time to "think" in the move</strong></p>
+<p><strong>Q: When should I stop searching with MCTS?</strong></p>
+<p><strong>A: As it is an on-going (anytime) search method, you can run it indefinitely, so you should stop at the latest possible time point you could, to maximize the searched space</strong></p>
+<p><strong>Q: After reaching a leaf node, following the selection policy, how do we choose the best action in a real game? We would need to explore all the children nodes.</strong></p>
+<p><strong>A: Yes, we expand by exploring all the children nodes, possibly in parallel, making them the new leaf-nodes. Also note that the number of random plays from each node is also adjustable based on the time and computational resources we have</strong></p>
+<center>
+<br><img width="100%" src="../../images/mbrl/MCTSRaw.svg"><br>
+Figure 6: The four stages of a single MCTS simulation round — Selection, Expanding, Simulation and Backup — shown on the game tree, together with the Upper Confidence Bounds (UCB) selection policy. Every node stores the number of visits $N$, the number of wins $W$ and the expected return $V = W/N$, all initialized to 0. $C$ is a constant (in some papers it is $\sqrt{2}$, for the case where $Q$ is within [0, 1]).
+</center>
+
+<blockquote>
+<p>The four steps of MCTS are part of a "simulation" round. Note that every simulation will contain many random plays to set the value for one leaf node; although technically these plays are also simulations.</p>
+<p>We see in the UCB relation in Figure 6 that the visit count for the children nodes $N_i$ is the divider, so the less visits a child node gets (with respect to the parent node visit count), the more likely it will be selected for exploration. This value balances the exploration-exploitation feature of MCTS.</p>
+</blockquote>
+<center>
+<br><img width="100%" src="../../images/mbrl/gif/mctsraw.gif"><br>
+Figure 7: An animated walkthrough of one MCTS round on a Tic-Tac-Toe game tree. Starting from the root node with all visit counts $N$ and values $Q$ (or the won-games ratio) initialized to 0, the animation cycles through Selection, Expansion (expanding to all children nodes in parallel or at random and adding them to the explored set), Monte Carlo Simulation (random play many times, recording win/lose) and Backpropagation (updating $N$ and $Q$ for all nodes along the path).
+</center>
+
+<blockquote>
+<p>Some works modify MCTS to save the value of $Q$ for each node not only on the explored path of the tree, but also on the randomly simulated path</p>
+</blockquote>
+<h4 id="go-game-policies">GO Game Policies</h4>
+<p>After pure MCTS showed its effectiveness in board games like GO [5], [6] in 2006, reaching advanced levels, the new challenge became mastering the game of GO even further by beating the human world master. GO is a board game with white and black stones, where the two players compete to hold and encircle the largest amount of areas on the board by placing the stones on the intersections (Figure 8). Each stone has a degree of freedom represented by the number of free intersections around it. If it has 0 degrees of freedom, then it becomes "captured" and should be removed. This also applies to a group of stones. The score is calculated by the number of stones and the degree of freedom for groups, which is called "area scoring".</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/goboard.jpg"><br>
+Figure 8: A GO board in mid-game. The stones sit on the intersections of the grid rather than inside the squares; the free intersections directly adjacent to a stone (or to a connected group of stones) are its degrees of freedom, and a stone or group left with 0 of them is captured and removed from the board. Photo by Elena Popova on Unsplash.
+</center>
+
+<p>This challenge has led to a series of advancements in the field (Figure 9), all of them based on MCTS and RL. Below, we will review this series of works, and how they improve on the previous models, namely, we start with:</p>
+<ul>
+<li>Alpha GO [7]: the first model to beat expert human GO players. It needs a dataset of human recorded plays to learn from initially.</li>
+<li>Alpha GO Zero [8]: The appended zero in the name is related to learning from 0 human datasets, only self-play and searching in simulated games</li>
+<li>Alpha Zero [9]: This is a generalization of Alpha GO Zero, where multiple board games, like Chess, GO, and Shogi were learned</li>
+<li>Mu Zero [4]: This is the most advanced version in this series (that we will review). What is most interesting in this model is its ability to learn the policy as well as a model of the game's dynamics that is good enough to plan with (not the literal rules). Namely the transition and reward models are learned jointly with the policy and value models.</li>
+</ul>
+<center>
+<br><img width="100%" src="../../images/mbrl/goModelsUpdated.svg"><br>
+Figure 9: The Alpha Go family of models and what each one adds. Alpha Go needs human-plays datasets; Alpha Go Zero learns from self-play only; Alpha Zero plays different games; Mu Zero learns the game dynamics itself. All of these models are based on combining MCTS with Reinforcement Learning.
+</center>
+
+<p>We start below with Alpha GO.</p>
+<h5 id="alpha-go">Alpha GO</h5>
+<p>This is the first work in the series [7] that combines the search of MCTS with Reinforcement Learning, learning both the policy model and the value model. In 2015 it was able to defeat a professional human player in the game of GO.</p>
+<p>The most important remarks regarding this method are as follows:</p>
+<ul>
+<li>
+<p>It needs human recorded plays to warm-start the RL policy model (by using supervised learning on these trajectories), as it shows that learning RL policies with rewards only limits the exploration ability of the learned policies. Additionally it uses the supervised learning model to replace the random play stage in MCTS (where the model plays against itself many times to estimate an average return from a given state). <em>The paper actually uses a lightweight version of the model here as it needs to run fast</em></p>
+</li>
+<li>
+<p>The selection policy in MCTS is modified to include the RL policy, namely as follows:</p>
+</li>
+</ul>
+<p>$$ a_t = \arg\max_{a} \left[ Q(s_t,a)  + C \ \mathcal{P}_{\pi}(s)\big|_a  \ \frac{\sqrt{\sum_b N(s,b)}}{1+N(s,a)}\right] $$</p>
+<p>Where $b$ is the children nodes, $\mathcal{P}_{\pi}(s)|_a$ is the prior based on the RL policy, and $C$ is a constant (in the paper it is set to 5).</p>
+<p>In this case, the prior will be updated between the MCTS simulations, so it will also be recorded for every node, exactly like the value and the visit count.</p>
+<ul>
+<li>
+<p>The RL policy model $\pi$ is trained through self-play, namely using policy gradient methods (like REINFORCE or PPO).</p>
+</li>
+<li>
+<p>As for the value model $V(s)$, estimating the expected return (win-rate), it is trained by regression on the final score of each self-play game. Inside the search, however, a leaf node is not evaluated by the value model alone: its value is blended linearly, with a factor $\lambda$, with the outcome of a fast random rollout from that leaf:</p>
+</li>
+</ul>
+<p>$$V(s_t) = (1-\lambda) v_{\theta}(s_t) + \lambda Z_t$$</p>
+<p>where $Z_t$ is the win/lose score of that rollout (usually 1, -1, or 0 for a tie in some games), $v_{\theta}$ is the value model, and $V(s_t)$ is the leaf evaluation that MCTS actually backs up. $\lambda$ trades off how far the search trusts the network against how far it trusts the rollout.</p>
+<h5 id="alpha-go-zero">Alpha GO Zero</h5>
+<p>In this update [8], the supervised learning policy model from human data is dropped. That happens as self-play is also used to train the policy model of the reinforcement learning model, but by <strong>producing its label directly from MCTS-calculated Q-Values</strong> as Figure 10 shows. In that regard, MCTS is categorized as a "Policy improvement operator" and the policy model is learning from scratch.</p>
+<p>The value model is updated based on each self-play, where it corresponds directly to the probability of winning given the current state, as follows:</p>
+<p>$$V_{\pi}(s) = \mathbb{E}_{\pi} [Z \mid s] $$</p>
+<p>In that regard, MCTS is categorized as a "Value Estimator enhancer".</p>
+<blockquote>
+<p>In case that was not clear: <strong>After each loop in MCTS (also called a simulation), the policy model $\pi(s)$ will be trained on the Q-vector from MCTS as a label with cross-entropy loss, and the value model will take the final result score $Z$ as a label with a similar binary classification loss function. Both steps are done for all states across the rolled-out path</strong></p>
+</blockquote>
+<p>Lastly the joint loss for both models will be as shown in Figure 10.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/alphago0.svg"><br>
+Figure 10: How Alpha Go Zero turns MCTS into training labels. Self-play with MCTS produces a visit count per action at the root; those counts, sharpened by a temperature parameter, form the training label for the policy head, while the final game score serves as the label for the value head. Both are combined into one joint loss over all states on the rolled-out path, and both heads share a common base part of the network.
+</center>
+
+<p>In this method there are two parts to the workflow:</p>
+<ul>
+<li>Offline training through self-play</li>
+<li>Online playing by utilizing both the trained policy model within the enhanced MCTS search in real time.</li>
+</ul>
+<blockquote>
+<p>Worth noting also regarding the structure of the network, that both the policy and value models share a base part, which was CNN layers for processing the grid of the GO or the chess board.</p>
+</blockquote>
+<h5 id="alpha-zero">Alpha Zero</h5>
+<p>In this paper [9], the last model of Alpha Go Zero is generalized for learning multiple board games.</p>
+<p>As the work in [10] (lessons learned from Alpha Zero) shows, the online deployment of the trained model is done within the MCTS search algorithm, namely in 3 steps:</p>
+<ul>
+<li>Full scan of the following possible steps for T1 timesteps within the tree. This should follow all the possibilities of taking every action in every step.</li>
+<li>Rollout utilizing the trained policy model, starting from all the branches found in the previous step, for T2 timesteps. This should give a possible imagined play given the set of possible states.</li>
+<li>Evaluating the resulting states from the previous step using the trained value function to estimate the winning probability.</li>
+</ul>
+<p>Then by taking the very first action associated with the highest value, we maximize the probability of winning the actual game. Figure 11 below illustrates this idea.</p>
+<p>This online deployment, though it needs more time for computation, shows to be better in practice than using the trained policy alone.</p>
+<blockquote>
+<p>This three-step reading is Bertsekas' abstraction of the search — full lookahead, truncated rollout, terminal cost approximation — which is exactly the structure of Model Predictive Control, and the bridge to part two. Alpha Zero itself runs its PUCT-guided MCTS at play time.</p>
+</blockquote>
+<center>
+<br><img width="100%" src="../../images/mbrl/alpha0Deploy.svg"><br>
+Figure 11: Online deployment of a trained Alpha Zero model. From the current state $s_t$, a full search enumerates the immediate actions, the trained policy rolls each branch forward, and the trained value model estimates $V(s_x)$ for the resulting states. The first action on the highest-valued branch is the chosen action.
+</center>
+
+<h5 id="mu-zero">Mu Zero</h5>
+<p>In Mu Zero [4], the game rules aren't provided, and the model should learn by itself how to play (and win) based on the sole environment interactions (parametric world model). This is done in Mu Zero in a learned world model $g()$ taking a vector from a latent state space $S_{hk}$ (where an encoder transforms the current and previous state into a latent vector; in the paper they used observations instead of states, following the more general Partially Observable MDP), with the current action, and giving the next latent vector as well as a reward value.</p>
+<p>Both the policy and value models are learned in the same way as Alpha Zero, but by utilizing the latent state space.</p>
+<p>All of the four models — the encoder, the world model, the policy and the value model — are learned jointly with one sum of loss values to be back-propagated through all the networks, utilizing the rollouts in the real games sampled from a replay buffer.</p>
+<p>To clarify this explanation, we start by defining the terminology (as in the Mu Zero paper):</p>
+<ul>
+<li>$S_{hk} = h(o_{i:k})$: an encoder taking the recent history of observation vectors and transforming it to latent space.</li>
+<li>$g(S_{hk},a_k) \rightarrow (S_{hk+1},r_{hk+1})$: a world dynamic model, predicting both the next latent vector, along with the reward for taking the action $a_k$</li>
+<li>$f(S_{hk}) \rightarrow (P_k',v_k')$: a prediction model containing both the policy and value models.</li>
+</ul>
+<p>The workflow for the simulation phase (before training, only to collect real rollouts):</p>
+<ul>
+<li>All the models' weights are initialized randomly</li>
+<li>Then in a loop: the current history of observations (in the real game) is passed to the encoding function $S_{hk} = h(o_{i:k})$.</li>
+<li>Then starting from the latent state $S_{hk}$, MCTS is applied utilizing the learned dynamic model $g(S_{hk},a_k)$. At the end, an action $a_k$ will be sampled based on the MCTS simulation round (based on the visit count).</li>
+<li>The sampled action will be performed in the real game, while saving the transition to the next state, the reward, and the visit count from the MCTS in a replay buffer.</li>
+<li>The last three steps will be repeated for the full episode until the game is finished, and the outcome will be saved in the buffer as well.</li>
+</ul>
+<p>This simulation phase will result in a replay buffer containing real trajectories generated by the models of Mu Zero.</p>
+<p>In the training phase:</p>
+<ul>
+<li>A trajectory is sampled from the buffer</li>
+<li>Recursively (from the last state), all the four models will be updated; while the labels for the policy and value models are exactly as in Alpha Zero, the dynamic world model is trained only through its reward prediction against the real rewards. There is deliberately no loss on the latent vector itself: the latent space is left unconstrained and only has to be good enough to predict reward, value and policy, which is why Mu Zero never needs to reconstruct observations.</li>
+</ul>
+<blockquote>
+<p>The ability to learn its own model of the dynamics allows Mu Zero to learn any game: board games, Atari games, or other games not tested in the paper.</p>
+</blockquote>
+<h4 id="learning-the-dynamics-directly">Learning the Dynamics Directly</h4>
+<p>Everything so far learned a model in the service of a search over a discrete game tree. A parallel line of work asks the same question for <strong>continuous control</strong> — a robot arm, a cart-pole, a walking body — where there is no tree to search and the state is a vector of real numbers. Three methods span most of that space, and each answers the model-error problem of the previous section differently.</p>
+<p><strong>PILCO</strong> [11] (2011) takes the non-parametric route from Figure 2. It fits a Gaussian Process to the transition function, which gives it not merely a prediction but a calibrated variance at every state, and then propagates that uncertainty analytically through a multi-step rollout to obtain a distribution over the return. Because it optimizes the policy parameters against that distribution rather than against one trajectory, it never over-trusts a region it has not visited, and it remains among the most data-efficient methods ever published — minutes of real interaction rather than days. The price is scale: Gaussian Processes do not cope with high-dimensional states or large datasets.</p>
+<p><strong>PETS</strong> [12] (2018) keeps the uncertainty and swaps the model. It trains an <strong>ensemble</strong> of probabilistic neural networks, reads the disagreement between them as the model's own ignorance, and plans at decision time: at each step it samples candidate action sequences, scores them across the ensemble, keeps the best ones (the Cross-Entropy Method), executes only the first action and replans. That is Model Predictive Control with a learned model — all three mitigations from the previous section applied at once.</p>
+<p><strong>World Models</strong> [13] (2018) and the <strong>Dreamer</strong> family [14] that grew out of it return to background planning, but move the whole problem into a latent space. An encoder compresses pixels into a small latent vector, a recurrent model learns the dynamics <em>in that latent space</em>, and the policy is then trained entirely inside the model — the agent improves without touching the real environment at all during the update. The kinship with Mu Zero is partial: all of them learn dynamics in a latent space, but where Mu Zero deliberately leaves that space unconstrained, World Models and Dreamer shape it by reconstructing the observation, which gives a richer training signal at the cost of modelling detail the policy may never need. The other difference is what the latent model is handed to — Mu Zero gives it to MCTS at decision time, Dreamer gives it to an actor-critic that trains in imagination.</p>
+<h3 id="wrapping-up-part-one">Wrapping Up Part One</h3>
+<p>Stepping back, every method in this part is an answer to two questions: <strong>where does the world model come from</strong>, and <strong>when do you plan with it</strong>. Figure 12 places them all on those two axes.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/methodsmap.png"><br>
+Figure 12: The methods of part one on the two axes of Figure 1 — where the world model comes from, and when the planning happens. Alpha Go and Mu Zero straddle the horizontal axis because they train in the background and still search at decision time. The dashed entries are the designed-model methods that part two takes up. Generated with AI by author.
+</center>
+
+<p>Two things stand out. The learned-model, decision-time corner is thin, and that is not an accident: planning at decision time inside a model you also had to learn is the hardest combination in the field, because search pressure and model error work against each other exactly as described above. And the strongest systems here, Alpha Zero and Mu Zero, decline to pick a side on the second axis at all — they train a policy in the background and <em>still</em> search at decision time, because the search repairs what the trained policy alone gets wrong.</p>
+<p>The left half of that map is where part two goes. A*, LQR and Model Predictive Control all plan in a model that was designed rather than learned, and they come from optimal control rather than reinforcement learning - a field that has been solving this same problem, with different words for the same objects, for considerably longer. We will connect the two vocabularies, and close with a path-planning example that puts MPC, A* and RL together.</p>
+<h2 id="part-two-optimal-control">Part Two: Optimal Control</h2>
+<h3 id="optimal-control-formulation">Optimal Control Formulation</h3>
+<p>Reinforcement Learning, which has its roots in Dynamic Programming, is about finding the optimal control policy of specific dynamical systems. However, these systems were also studied and controlled using a different set of analytical methods, that tried to find a closed-form solution, rather than learning a policy, namely in an older field called: <strong>Optimal control</strong>.</p>
+<p>So in that regard, the policy is found without learning, but by modeling the system under study. These approaches worked for contained systems, like the mass-spring-damper system, or balancing items on a surface, where the parameters can be clearly estimated. However, these methods cannot address systems like board games, or multi-player video games, where the system behavior cannot be written as simple equations.</p>
+<p>Here we start by introducing the terminology used in this field (and you can easily note the equivalent symbols used in RL), and in a later section we will introduce one of its most famous methods, LQR (Linear Quadratic Regulator).</p>
+<p>Given the system below:</p>
+<p>$$
+x_{k+1} = f(x_k,\mu_k,\omega_k): \  k=0,1,\dots,n$$</p>
+<p>governing how the next state $x_{k+1}$ results from the current one $x_k$, as an element from the state space $X$. $\mu_k$ is the control vector belonging to the control space $U$ (in RL this is the action space). Lastly, $\omega_k$ is random noise in the system from the noise space $\Omega$. The optimal control target is to get a formula for the policy vectors</p>
+<p>$$ \pi = \lbrace \mu_0 , \mu_1, \dots, \mu_n \rbrace$$</p>
+<p>which minimizes the total cost over an infinite time horizon, given as:</p>
+<p>$$J_{\pi}(x_0) = \lim_{N\to \infty} \mathbb{E} \left[ \sum_{k=0}^{N-1} \alpha^k g(x_k, \mu_k(x_k), \omega_k ) \right]$$</p>
+<p>where $g$ is the cost of one step (the negative of the reward in RL) and $\alpha$ is the discount factor. This total trajectory cost can be decomposed, similar to the Bellman equation, as the cost of the current step, and the estimated cost for the rest of the trajectory. We will add the minimization requirement to the formula as well, which gives the optimal cost:</p>
+<p>$$J^{\ast}(x_{k}) = \min_{\mu_k \in U} \mathbb{E} \left[ g(x_k, \mu_k, \omega_k ) + \alpha J^{\ast}(f(x_k, \mu_k, \omega_k )) \right]$$</p>
+<p>To connect the two vocabularies, the table below lists the equivalent terms:</p>
+<table>
+<thead><tr>
+<th>Reinforcement Learning</th>
+<th>Optimal Control</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>state $s$</td>
+<td>state $x$</td>
+</tr>
+<tr>
+<td>action $a$</td>
+<td>control $\mu$</td>
+</tr>
+<tr>
+<td>reward $r$ (maximized)</td>
+<td>cost $g$ (minimized)</td>
+</tr>
+<tr>
+<td>value $V(s)$</td>
+<td>cost-to-go $J(x)$</td>
+</tr>
+<tr>
+<td>discount factor $\gamma$</td>
+<td>discount factor $\alpha$</td>
+</tr>
+<tr>
+<td>world model (transition function) $f_s$</td>
+<td>system equation $f$</td>
+</tr>
+</tbody>
+</table>
+<p>Note also that we used the system formula $f()$ above. We will return to this formula again when extracting the equation of LQR later.</p>
+<h3 id="mpc-model-predictive-control">MPC (Model Predictive Control)</h3>
+<p>This methodology is considered Model-based reinforcement learning because it utilizes a world model to test multiple different possible trajectories up to a certain length in the future, calculating the return (as accumulated reward) on these paths. Based on these simulation results, it recommends taking the first action of the trajectory of the highest return, for the agent in the real world, as Figure 13 shows. From this explanation, we can see here three variables that lead to many different variants of MPC:</p>
+<ul>
+<li>
+<p>The length of the simulated trajectories: this should be long enough to experience the consequences of any given action. But longer simulations will of course slow down the algorithm.</p>
+</li>
+<li>
+<p>The number of tested trajectories: too few will ignore promising actions and too many will be slow.</p>
+</li>
+<li>
+<p>The policy for testing itself: MPC in that regard will be enhancing over an existing policy (including a random policy: in which case it will be called <em>random shooting</em>), by testing that policy in that exact situation (locally optimal) and for multiple time steps in the future, with some randomization (to allow multiple possibilities).</p>
+</li>
+</ul>
+<p>Two points worth noting here:</p>
+<ul>
+<li>
+<p>We can be running a good global policy and still use MPC to improve it further for the exact states we're applying it to.</p>
+</li>
+<li>
+<p>MPC is utilized mostly in real time for control programs based on an existing world model (at decision time), and commonly used with deterministic environments allowing for long-term trajectory forecasting.</p>
+</li>
+</ul>
+<center>
+<br><img width="100%" src="../../images/mbrl/mpc.svg"><br>
+Figure 13: How MPC methods work for every time step: the agent tests multiple action sequences in the simulated model (imagination), then applies only the first action of the sequence with the highest return in the real world.
+</center>
+
+<h3 id="lqr-linear-quadratic-regulator">LQR: Linear Quadratic Regulator</h3>
+<p>Based on the optimal control formulation above of the dynamical systems, one of the most popular solutions (LQR) is derived based on the linearity assumption of the system. Namely, we can rewrite the system equations in matrix formulas as follows (leaving the noise out for simplicity):</p>
+<p>$$ 
+x_{k+1} = A x_k + B \mu_k $$ </p>
+<p>Which is the linear part of the name. Furthermore, the cost at any step is assumed to be quadratic, as follows:</p>
+<p>$$
+g(x,\mu) = x^T Q x + \mu^T R \mu$$</p>
+<p>Based on the final formulation of the accumulated cost (negative return):</p>
+<p>$$J^{\ast}(x_k) = \min_{\mu_k \in U} \mathbb{E} \left[ g(x_k, \mu_k, \omega_k ) + \alpha J^{\ast}(f(x_k, \mu_k, \omega_k )) \right]$$</p>
+<p>We can rewrite it as follows:</p>
+<p>$$J^{\ast}(x_k) = \min_{\mu_k \in U} \left[ x_k^T Q x_k + \mu_k^T R \mu_k + \alpha J^{\ast}(A x_k + B \mu_k) \right]$$</p>
+<p>The last formulation can lead us to the following formula:</p>
+<p>$$ J(x) = x^T K x $$</p>
+<p>Where $K$ is a positive symmetric matrix. This relation is also true (with a corresponding $K^{\ast}$ matrix) in the case of the optimal policy and optimal cost.</p>
+<p>To find $K^{\ast}$ it is proven that we should solve the Riccati Equation [10], given here without discounting ($\alpha = 1$):</p>
+<p>$$
+\begin{aligned}
+K &amp;= F(K) \cr
+F(K) &amp;= A^T(K-KB(B^TKB+R)^{-1}B^TK)A + Q
+\end{aligned}
+$$</p>
+<p>After we find $K^{\ast}$, this is good news, as we now have a formula for the optimal return, and since we also assumed that the world model is linear, the optimal policy is linear too:</p>
+<p>$$\mu^{\ast}(x) = L x$$</p>
+<p>Where it is also proved that this matrix ($L$) will be given in terms of $K^{\ast}$ as well:</p>
+<p>$$ L = - (B^TK^{\ast}B+R)^{-1}B^TK^{\ast}A$$</p>
+<p>Which gives us our optimal policy.</p>
+<h4 id="non-linear-systems">Non-linear Systems</h4>
+<p>LQR above solves the issue but only for linear systems, which is not always the case.</p>
+<p>To address non-linear systems, we can use a small trick, namely approximating to a linear system (locally) then applying the LQR policy there.</p>
+<p>So in case we have the nonlinear system:</p>
+<p>$$
+ x_{k+1} = f(x_k, \mu_k) $$ </p>
+<p>we can take the derivative at the current time point:</p>
+<p>$$ \partial x_{k+1} = \frac{ \partial  f}{\partial x_{k}} \partial x_{k} + \frac{\partial  f}{\partial \mu_{k}}  \partial \mu_{k}$$</p>
+<p>Therefore we have an approximation of the matrices: $A = \frac{ \partial  f}{\partial x_{k}}$ and $B = \frac{\partial  f}{\partial \mu_{k}}$ to find $K^{\ast}$ and $L$.</p>
+<h3 id="pid-proportional-integral-derivative-controller">PID: Proportional - Integral - Derivative Controller</h3>
+<p>In some cases where it is hard to model the system parameters, and we have to perform real-time control, we can apply simple methods known as feedback control. For example, controlling an air conditioner to reach an optimal value in a room (where many factors influence how much we should heat the air), or controlling robot wheels to move a given distance.</p>
+<p>How does that compare to Reinforcement Learning?</p>
+<ul>
+<li>Here we don't have an environment model, so we can exclude learning by simulation</li>
+<li>We can theoretically use model-free RL learned from rollouts, however, we are mostly controlling here one variable (like rotation speed, or heating intensity), so a simple formula with calibrated parameters will do fine. For instance the Proportional - Integral - Derivative Controller <strong>(PID)</strong>
+</li>
+</ul>
+<p>The idea for PID is simple: we measure the current tracked value $y(t)$ at time point $t$ (in real time under operation), then we subtract it from the desired value $y'(t)$ to get the error signal $e(t) = y'(t) - y(t)$. Based on that signal, we adjust the control signal $u(t)$ following a generic relationship, that contains a direct proportional term of that error, as well as an integral and a derivative term, each multiplied by an experimentally set parameter. This last part is very important, as PID will require thorough testing and calibration to find the optimal values for every case.</p>
+<p>$$ u(t) = A e(t) + B \int e(t) dt + C \frac{d e(t)}{dt}$$</p>
+<p><strong>Q: Can we use PID to balance a pole on a cart (famously balanced with DQN methods)?</strong></p>
+<p><strong>A: Yes, there is one parameter to control: the force on the cart</strong></p>
+<h3 id="heuristic-search-methods">Heuristic Search Methods</h3>
+<p>These are traditional AI methods for decision-time planning. For every state, the agent forms a sub-tree of children nodes (next-step states), and then advances through them until it reaches an edge node (called leaf node), where the sub-tree node values are unknown. Then it has to estimate the value (expected return) of this node and use it to update all the parent nodes sequentially across the navigated path up to the root node.</p>
+<h4 id="a-heuristic-search">A* (Heuristic Search)</h4>
+<p>It is a heuristic search method applied as a tree search, and famously used for path planning in robotics. The value in this method is calculated as the negative sum of the distance/cost to the needed node, and the estimated distance/cost from it to the goal node. The task of A* will then be following the path of the least cost/highest value nodes (Figure 14). This method can guarantee reaching the goal node with the least cost (if possible at all) given that the estimated cost is admissible (meaning it never overestimates the real cost, but it can underestimate it).</p>
+<p>The formula of A* can be written as:</p>
+<p>$$ J_{s_0}(s_t) = g(s_0,a) + J_{s_1}(s_t)$$</p>
+<p>Which seems similar to the Bellman formula: the cost to reach the target $s_t$ from the initial location $s_0$ is the cost of the current step added to the estimated cost to reach the final destination from there.</p>
+<p>This search through the tree will result in a cost or value map, which can be used to get the best action in the initial current state and apply it in the real world, then recalculating this map for the next state (in other words, applying MPC).</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/astar.svg"><br>
+Figure 14: One step of A*: the visited nodes (red), the frontier (blue), and the rule for picking the next frontier node, as the least sum of the cost to come $g(n)$ and the estimated cost to goal $h(n)$.
+</center>
+
+<h2 id="practical-example-robot-path-planning">Practical Example: Robot Path Planning</h2>
+<p>In this section, we will go over the most common and important path planning and navigation methods, looking esp. for useful and efficient formulations of the problem where reinforcement learning can be used to improve the result. The motivation here is that once we gamify the planning problem, we don't need to "plan" an optimal path, instead we can start to "learn" what such a path might look like, as learning has the advantage of being easier to deploy and more flexible than fixed formula algorithms. Some may still see these ideas as debatable, but exploring a learning alternative is definitely an interesting quest worth the effort. What is more important is the correct application or deployment of such alternatives: using it in just any sub-task of the planning problem might not guarantee the full exploitation of its potential.</p>
+<p>This is why learning the environment model in addition to the best policy model (the planner) is essential for that comparison. This is especially useful for the case of unknown or uncertain environments as in SLAM problems: the agent interacts with the real environment, a world model is learned from these interactions to create simulations, and the policy model is trained on the real as well as the simulated trajectories.</p>
+<h3 id="difference-between-navigation-and-planning">Difference between Navigation and Planning</h3>
+<p>We start our review by differentiating between two important keywords in the field, Navigation and Planning:</p>
+<ul>
+<li>
+<strong>Planning</strong>: is the problem of finding a path towards a goal utilizing a known map of the area. It is also called motion planning or path planning.</li>
+<li>
+<strong>Navigation</strong>: unlike planning, it doesn't depend on any representation of the environment map, which makes it simpler. Instead it uses direct surrounding readings from sensors; as an example, reactive navigation methods (Braitenberg Vehicles, Bug 1 and 2) control the speed and steering angle directly based on sensing the goal and obstacle locations.</li>
+</ul>
+<h3 id="reactive-navigation">Reactive Navigation</h3>
+<p>These are navigation approaches that depend directly on sensing the obstacles as well as the relative goal location. So it is mainly a formula that takes the locations of the goal and the nearby obstacles to calculate the speed and rotation directly, for example: PID controllers.</p>
+<h4 id="braitenberg-vehicles">Braitenberg Vehicles</h4>
+<p>These are special controllers for reactive navigation. We will explain next their most basic formula; more extended formulas can be found in [15], [16].</p>
+<p>In this setting, as Figure 15 shows below, two sensors measure the closeness to the goal (from each sensor position): left sensor $S_L$ and right sensor $S_R$. The exact reading for the left one (and similarly for the right) is given by:</p>
+<p>$$ S_L = \frac{200}{(x_L-x_{goal})^2+(y_L-y_{goal})^2+200} $$</p>
+<p>From these readings, the needed speed is directly:</p>
+<p>$$ v = v_{max} - S_L - S_R $$</p>
+<p>and the steering angle of the front wheels:</p>
+<p>$$ \gamma = K_s (S_R - S_L) $$</p>
+<p>where $K_s$ is a constant that can be set experimentally (its sign should make the robot turn towards the sensor with the higher reading).</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/braitenberg.svg"><br>
+Figure 15: Braitenberg Vehicle Model (similar to the navigation done by some insects)
+</center>
+
+<p>However, this model cannot handle navigation around obstacles, and this is why it is usually implemented with other planning and navigation models, where switching between them is done based on the situation. Our example will show such a combination.</p>
+<h4 id="simple-automata">Simple Automata</h4>
+<p>Under this category we have Bug 1 and Bug 2, which are also considered reactive navigation methods.</p>
+<p>These methods have the following assumptions:</p>
+<ul>
+<li>There are sensors for nearby obstacles (like Lidar)</li>
+<li>The position of the robot as well as the goal is always known in the world coordinates</li>
+</ul>
+<p>Based on that, the Bug 2 algorithm has the following logic:</p>
+<ol>
+<li>Define the straight path from the robot starting position towards the goal (Line M).</li>
+<li>Follow the line.</li>
+<li>If the robot encounters an obstacle on that line, turn right around it.</li>
+<li>Keep turning right around the obstacle until a new point on Line M, closer to the goal than the point of departure, is found: go to that point and resume following the line.</li>
+</ol>
+<h3 id="map-based-planning">Map-based Planning</h3>
+<p>These methods utilize a map representation of the environment. Based on the nature of this representation, we have graph-based methods and occupancy grid methods (Figure 16).</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/gridvsgraph.svg"><br>
+Figure 16: Map representation methods, for the same map: occupancy grid (left) or graph (right). Generated with AI by author.
+</center>
+
+<h4 id="graph-based">Graph-based</h4>
+<p>A graph is a mathematical structure that contains two elements:</p>
+<ul>
+<li>Vertices (or Nodes): In the planning case, they represent positions in the environment (or poses) attached to specific coordinates. In this case it is called an "embedded graph".</li>
+<li>Edges: they link the vertices together, and represent in this case a possible path between two vertices. In case they are directed, the graph is called a "directed graph". Values such as the cost of crossing (usually distance, but can be also curvature or terrain roughness), exact path shape or speed limit can be attached to edges.</li>
+</ul>
+<p>Traversing from a starting node to a destination node in a graph, while keeping the edge costs to a minimum, is the definition of graph search problems, which are equivalent to planning the optimal path.</p>
+<p>In these graph methods we also categorize some (or all) of the nodes under one of two sets:</p>
+<ol>
+<li>
+<p><strong>The explored set</strong>: these are the already visited nodes during the search: the program already checked them (and reached them). At the start we usually have one node there: the starting node.</p>
+</li>
+<li>
+<p><strong>The Frontier</strong>: all the nodes in direct connection with the explored set, and not yet explored.</p>
+</li>
+</ol>
+<h5 id="breadth-first-search">Breadth First Search</h5>
+<p>In this case, as the name suggests, each child node on a specific "depth" (order of steps) from the starting node will be examined, before any node at a higher depth, as Figure 17 shows below.</p>
+<p>The order of examination of this set (actually the Frontier here) is simple: first-in first-out, so it is an ordered set.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/graphsearch.svg"><br>
+Figure 17: Breadth First Search, UCS and A* on the same graph. The numbers are the order of visiting the nodes and the found path is in red. Breadth First ignores the edge costs, UCS finds the cheapest path but searches in all directions, and A* finds the same path while visiting far fewer nodes. Generated with AI by author.
+</center>
+
+<h5 id="uniform-cost-search-ucs">Uniform Cost Search (UCS)</h5>
+<p>In this method, we optimize a bit further over breadth-first. Namely, we check the nodes in the frontier starting from the node of the lowest value of this function:</p>
+<p>$$ f(v) = g(v) + h(v) $$</p>
+<p>Where:</p>
+<ul>
+<li>$g(v)$ is the <em>cost to come</em> to this node from the starting node: easily found by adding the costs of the linking edges</li>
+<li>$h(v)$ is the <em>cost to go</em> from this node to the destination node: not easily found, as the edges on that path are not explored yet.</li>
+</ul>
+<p>In UCS we approximate the second term to 0, which means we choose the node $v^{\ast}$:</p>
+<p>$$v^{\ast}=\arg\min_{v} f(v)= \arg\min_{v} g(v)$$</p>
+<h5 id="ad">A*/D*</h5>
+<p>One may note here that $h(v)$ can be estimated in different ways, but there is always a minimum path length that cannot be shortened more. An estimate that never exceeds the real cost is exactly the special case we're interested in, called an <strong>admissible estimate</strong>. A consequence of that is the guarantee that such a search method would always find the optimal path. In the <strong>A star</strong> method this is fulfilled by using the euclidean distance between nodes, which is the minimum distance between two points. This, however, is after assuming that the cost is related only to distances.</p>
+<p>Figure 18 shows how such a search works in the graph.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/astarWorkflow.svg"><br>
+Figure 18: A* Workflow
+</center>
+
+<p>Another popular extension of the A* method is the D* method, in which the cost map (basically the pre-calculated edge costs) can be modified quickly, only locally, to adapt to new changes in the environment (ex. newly discovered obstacles), and the occupancy grid can have continuous values for its cells (between 0 and 1). D* then supports incremental cheap replanning. Therefore, the feature of the D* method is its ability to change the cost map mid-movement, as sensors have limited accuracy and the robot discovers new parts each time through its movement.</p>
+<h4 id="occupancy-grid">Occupancy Grid</h4>
+<p>Occupancy Grid representation in its simplest form is dealing with the environment space as a set of square cells, with a value of 1 if the cell represents an obstacle or 0 if it is free. Three assumptions are usually made here:</p>
+<ul>
+<li>The robot works within this set of cells</li>
+<li>The robot occupies one cell at each given moment</li>
+<li>The robot moves within the neighbour cells (in 8 or fewer directions)</li>
+</ul>
+<p>Using an Occupancy Grid and given that the goal is known we can calculate a <strong>distance map</strong> (a cost map), in which every free cell has a value representing the shortest distance to the goal. Then starting from any position of the robot, finding the optimal path is a matter of "rolling down the hill" by choosing the neighbouring cell with the least cost every step. This path, however, should be completed by another local navigation policy between cells, such as the Braitenberg Vehicle model.</p>
+<p>One final note here is that planning methods like A* can be applied here; however, the "cost to go" is no longer an approximation, it is the exact minimum distance to the goal node.</p>
+<h4 id="distance-map-cost-map">Distance Map (Cost Map)</h4>
+<p>However, calculating the map is the slow step here. Namely, the cost for every cell is the euclidean distance $\sqrt{\Delta_x^2 + \Delta_y^2}$ (or the Manhattan distance) between that cell and its neighbour of the lowest cost, added to the cost of that neighbour. We start calculating from the goal cell, where the cost should be 0, similar to the Breadth First Search that we explored earlier (with the goal as the root node). The workflow is illustrated in Figure 19.</p>
+<p>The first note here is the need for multiple iterations to find the optimal cost for every cell, which will take into account avoiding obstacles. Namely, for a grid of $N \times N$ cells, $O(N)$ iterations with $O(N^2)$ steps each. This is a huge computational load, that is also tied to a specific goal (but any starting cell can be chosen).</p>
+<p>As a side note for the occupancy grid, we may want to do a "dilation" process for obstacle borders in all directions if:</p>
+<ul>
+<li>The robot size is bigger than one cell; the dilation kernel should be equal to the difference</li>
+<li>The robot moves at higher speed, which should also influence that kernel to avoid collisions</li>
+</ul>
+<center>
+<br><img width="100%" src="../../images/mbrl/maprepresentations2.svg"><br>
+Figure 19: Distance Map calculation in an occupancy grid
+</center>
+
+<p>It's important to note here that the cost should be defined based on the desired criteria, which could be:</p>
+<ul>
+<li>movement distance</li>
+<li>curvature of path (turning angles)</li>
+<li>time needed to reach the goal</li>
+<li>terrain of crossed areas (stairs, rough ground)</li>
+</ul>
+<h4 id="roadmap-planning">Roadmap Planning</h4>
+<p>In the occupancy grid representation, a cost map has to be calculated first, which is attached to one goal; this phase is called the <strong>Planning Phase</strong> (similar to background planning defined in MBRL methods). The next phase is the <strong>Query Phase</strong> (similar to decision-time planning), where we also feed the starting position of the robot.</p>
+<p>To avoid the limitation of defining a fixed goal for the cost map, another set of methods, called Roadmap Planning, was proposed. The idea of these methods is simple:</p>
+<p>If we define the path costs between a set of proposed nodes in the space, we can apply algorithms like A* on that graph to reach the final goal, without the need to calculate a cost map, or define a fixed goal. However, reaching the starting node at first and "getting off" from the final node to the goal location should be planned by another local method like Bug 2 or the Braitenberg Vehicle.</p>
+<p><strong>How do we select the nodes?</strong></p>
+<p>We can make a uniform distribution of the nodes across space. However, there is a more efficient selection method, namely by finding the distance of each pixel (cell) to its closest obstacle, then thinning this map to its peak points, which give the edges between nodes. This is, however, a slow method for large maps.</p>
+<p>Another alternative is <strong>Probabilistic Roadmap Methods (PRM)</strong>.</p>
+<h5 id="prm-probabilistic-methods">PRM (Probabilistic Methods)</h5>
+<p>In this variant the roadmap nodes are chosen as follows:</p>
+<ol>
+<li>Random distribution of nodes over the space.</li>
+<li>Try to connect each node to every other node with an edge (in an obstacle-free path). That edge will have a cost and path assigned to it.</li>
+<li>Repeat steps 1 and 2 multiple times, calculating the connectivity ratio each time (average edges per node), then select the roadmap of the highest ratio.</li>
+</ol>
+<p>After building the roadmap, methods like A* can be used to traverse from the starting location to the end location, using the cost of the edges. Vertices (Nodes) in this graph will be embedded, i.e. saving the coordinates in each node, and as a result the computationally expensive planning step (of calculating the cost map for each goal) will be much lighter. However, one important practical note is that not all robots have the same movement capabilities; this requires enforcing limitations on the shape of paths that can be drawn between nodes. Namely, we don't need just obstacle-free paths, but also <strong>drivable paths</strong> based on the robot model we have. Unlike A* methods, PRM cannot guarantee an optimal path or even finding a path at all, due to its random sampling step.</p>
+<h5 id="drivable-paths-based-on-the-motion-model-of-the-vehicle">Drivable Paths Based on the Motion Model of the Vehicle</h5>
+<p>The problem with the last method (PRM) is that the robot cannot always follow the exact path of the edges, because of its motion model: for example, is the curvature doable? Is returning backwards an option?</p>
+<p>Namely, given a path associated with an edge, whose two states are as follows:</p>
+<p>$$
+\begin{aligned}
+P_0 &amp;= (x_0,y_0,\theta_0 ) \cr
+P_{target} &amp;= (x_{target},y_{target},\theta_{target} )
+\end{aligned}
+$$</p>
+<p>We can define the speed $v$ and steering angle $\gamma$ needed to move between the two poses in steps of $\Delta t$ (based on the bicycle model) as follows:</p>
+<p>$$v = \frac{\sqrt{\Delta x^2 + \Delta y^2}}{\Delta t}$$</p>
+<p>$$
+\gamma = \arctan{\frac{L \times \Delta \theta / \Delta t}{v}}
+$$</p>
+<p>Where $L$ is the robot wheelbase length. For reference, the robot bicycle model is shown in Figure 20.</p>
+<center>
+<br><img width="100%" src="../../images/ros2starter/bimodel.svg"><br>
+Figure 20: Bicycle Forward Model representing the motion model
+</center>
+
+<p>The solution to make planning methods compatible with the motion models of robots is to define and utilize a set of possible movement segments (primitives) by the robot. We mention two of these methods below:</p>
+<ul>
+<li>
+<p><strong>Dubins Paths</strong>: This method defines the shortest path linking two poses together with a specific curvature (with an upper limit). So it takes the start and end poses as inputs. An alternative to Dubins paths which defines backwards movement as well is the Reeds-Shepp path planner.</p>
+</li>
+<li>
+<p><strong>Lattice Paths</strong>: Unlike Dubins paths, it defines multiple target poses based on the starting pose and a given motion model of the robot.</p>
+</li>
+</ul>
+<p>In lattice paths the curvature $k$ of the segment primitives is used to vary these options. This curvature is the inverse of the radius of that curve (this means a straight line has zero curvature). It is also related to the steering angle as below, which will also enable us to denote the maximum curvature for a robot:</p>
+<p>$$k_m = \frac{\tan \gamma_m}{L} = \frac{1}{r}$$</p>
+<p>So for example Lattice paths can define three possible values for the curvature $k$ from a given set $\lbrace 1,0,-1 \rbrace$ with two values for the velocity $v \in \lbrace 1,-1 \rbrace$, and every possible pair of these will define a possible segment (3×2=6 pairs).</p>
+<p>Practically we start from the starting position of the robot, grow all the possible primitives of the lattice paths and delete the ones colliding with obstacles or other edges.</p>
+<p>Therefore lattice has some features over Dubins:</p>
+<ul>
+<li>We control (and know in advance) the cost of every segment, which could be related to the curvature as well as the path length.</li>
+<li>In some common forms of lattice, the edges integrate well with square cells in a grid; this makes defining a path along the cells and then converting it in terms of lattice segments a very straightforward approach. Figure 21 shows this idea of integration.</li>
+</ul>
+<center>
+<br><img width="100%" src="../../images/mbrl/lattice.svg"><br>
+Figure 21: Lattice planner fitting with a grid
+</center>
+
+<p>It is worth noting that the lattice planner shown in the figure is only one of the possible definitions for the paths; other definitions of the curves (like the ones in the <a href="https://github.com/sbpl/sbpl">SBPL package</a> of the Search-Based Planning Lab [17]) are also possible.</p>
+<h5 id="planning-in-configuration-space-with-rapidly-exploring-random-trees-rrt">Planning in Configuration Space with Rapidly-exploring Random Trees (RRT)</h5>
+<p>This method can be seen as an incremental PRM guided by Dubins planner primitives (that is also compatible with the robot motion model).</p>
+<p>The algorithm for RRT goes as follows:</p>
+<ol>
+<li>Initiate the set $Nodes = \lbrace (x_0,y_0,\theta_0) \rbrace$, of only the robot starting pose.</li>
+<li>While $Size(Nodes) \lt N$:<ol>
+<li>Sample a random robot pose $(x,y,\theta)$ in the free space.</li>
+<li>Try to link this new pose to the nearest pose of the set $Nodes$ using Dubins paths or Braitenberg Vehicles.</li>
+<li>If no collision-free path is found, skip and return to the sampling step.</li>
+<li>If a path is found, add the new pose to the $Nodes$ set.</li>
+</ol>
+</li>
+<li>Repeat the loop in step 2 several times until a good enough coverage of the space is found.</li>
+</ol>
+<p>This is one of the simplest variants of RRT methods. As advantages for this method we see:</p>
+<ul>
+<li>Random sampling can be done multiple times until a graph with good coverage of the space is found.</li>
+<li>Unlike PRM where samples have to be at a certain distance from obstacles regardless of the robot pose, in RRT the shape of the robot with its pose can be involved in sampling, and as a result a bigger range of movements is allowed.</li>
+</ul>
+<p>As disadvantages:</p>
+<ul>
+<li>The path found with RRT is not guaranteed to be optimal.</li>
+<li>There is always a final "jump" from the last node to the final goal.</li>
+</ul>
+<h5 id="curvature-polynomial">Curvature Polynomial</h5>
+<p>The problem with the previous methods utilizing Dubins Paths or Lattice Primitives is that (although they are feasible for the robot motion model and continuous over the distance and rotation angle) they are not continuous in the steering angle (or equivalently curvature) space. The robot is supposed to turn its steering sometimes instantly from $-\frac{\pi}{3}$ to $\frac{\pi}{3}$, which is not realistic, as there should be a small time step in which this change of $\gamma$ is happening. As a result, the robot cannot follow these paths exactly, so it drifts from them, and in the worst case these paths are no longer possible due to collisions.</p>
+<p>That's why the methods of <strong>Continuous Curvature paths</strong> were proposed. In fact, it was long known that driving roads of real traffic have to be of continuous curvature for smooth driving. One method suggests making the curvature $k$ a <em>continuous</em> function of the distance passed $s$, therefore making any change between two given curvatures a smooth process.</p>
+<p>To view exact models of these methods, please refer to chapter 6 of Peter Corke's robotics book [16].</p>
+<h3 id="the-example">The Example</h3>
+<p>The source code is <a href="https://gitlab.com/engyasin/mbrl4pathplanning">available here on Gitlab</a>.</p>
+<p>The overview above gives a fairly complete map of the path planning and navigation methods, especially for mobile robots. We can also note that these methods fall into two categories: <strong>global planners</strong> (like A* or RRT), which plan a whole path over a map, and <strong>local planners or navigators</strong> (like Dubins paths, lattice primitives or Braitenberg vehicles), which decide the next motion from the robot's surroundings. Lattice primitives sit in between: each one is a local motion, but connected into a graph they give a global planner a map that respects how the robot can move. That is how our baseline uses them.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/leveledplanning.svg"><br>
+Figure 22: Global and Local Planners
+</center>
+
+<p>Our example uses both levels (Figure 22), as most real robots do: a global planner (a state lattice searched with A*) plans the path once, and a local reactive controller follows it. Then we ask where learning can help: can an RL agent replace the local controller, or correct it, and does learning a world model (MBRL) make that cheaper?</p>
+<h4 id="the-environment">The environment</h4>
+<p>The robot is a bicycle (car-like) model that drives through procedurally generated indoor maps of 150×150 px, with rooms split by binary space partitioning and one door per wall (Figure 23). At a scale of 1 px ≈ 5 cm and 1 step ≈ 0.25 s, it is a 40 cm robot with a top speed of about 1 m/s (5 px per step), forwards or backwards, and a front-wheel steering angle of up to ±75°. Its actuators are rate-limited, so the speed and the steering angle cannot jump, which makes the robot more realistic and harder to control.</p>
+<p>The floor is not perfect either: a smooth traction field (up to 12 % loss of grip), wheel slip, steering noise and a small sideways drift disturb every step. Only the simulated robot feels these disturbances; the planner and the controller use the nominal motion model, as they would on a real robot.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/pipeline.png"><br>
+Figure 23: One of the maps: walls (green), the state lattice (grey), the A* path (yellow) and the driven path (magenta)
+</center>
+
+<p>An episode samples a map from a pool of 8 training maps, a goal, and a start 15 to 250 px away from it (straight-line distance). The robot has 250 steps to reach the goal, which counts as reached when the step's path passes within 3 px of it.</p>
+<h4 id="the-baseline-state-lattice-a-path-follower">The baseline: state lattice + A* + path follower</h4>
+<p>The baseline is a classical pipeline with no learning in it:</p>
+<ol>
+<li>
+<strong>State lattice:</strong> a breadth-first flood over $(x, y, \theta)$ from a start pose, using six motion primitives (±5 px straight or turning by ±45°) as edges, as in Figure 21 [18]. End poses are binned to 4 px × 45°; a new bin becomes a node, an occupied bin just receives the edge, which closes loops and gives A* real alternatives. The lattice is built once per map (about 1 s) and reused for every goal.</li>
+<li>
+<strong>A*</strong> [19] searches the lattice once per episode. The costs are in pixels (arc length plus a turning and a reversing penalty), so the straight-line heuristic stays admissible.</li>
+<li>
+<strong>Path follower:</strong> a Braitenberg-style seek-and-avoid controller [15] with 13 range sensors, which chases a "carrot" 12 px ahead along the A* path. The carrot must stay in line of sight, otherwise the robot deadlocks at doorway corners. A collision guard checks the arc swept in the next two steps and repairs the steering if needed. There is no replanning. Figure 24 shows the whole pipeline on one episode.</li>
+</ol>
+<center>
+<br><img width="100%" src="../../images/mbrl/gif/baseline.gif"><br>
+Figure 24: The baseline on one evaluation episode: the lattice is flooded breadth-first over the map (newest edges in cyan), A* plans on it (yellow), and the follower drives the plan (magenta). It reaches the goal in 66 steps.
+</center>
+
+<h4 id="the-rl-framework">The RL framework</h4>
+<p>The same simulator is wrapped as a Gymnasium environment, so the navigation problem becomes an MDP:</p>
+<p><strong>State (observation):</strong> a vector in the robot's own frame, roughly in $[-1, 1]$:</p>
+<ul>
+<li>13 range readings over a 170° field of view (max. range 14 px), measured from the robot's body</li>
+<li>the goal: $\tanh(d/50)$ of its distance $d$, and the cosine and sine of its bearing</li>
+<li>the measured wheel speed and steering angle, which lag the command because of the rate limits</li>
+<li>the next 4 waypoints of the A* path, rotated into the robot's frame</li>
+<li>for residual agents, also the follower's current command $(v_{base}, \gamma_{base})$</li>
+</ul>
+<p><strong>Actions:</strong> two types, one per family of algorithms:</p>
+<ul>
+<li>
+<em>discrete</em>: the motion primitives of the lattice (DQN)</li>
+<li>
+<em>residual</em>: a bounded correction $(\Delta v, \Delta \gamma) \in [-1, 1]^2$ added to the follower's command, so the agent starts from the baseline and only learns what to change (SAC, PPO):</li>
+</ul>
+<p>$$ v = v_{base} + 0.3\, \Delta v \, v_{max}, \qquad \gamma = \gamma_{base} + 0.3\, \Delta \gamma \, \gamma_{max} $$</p>
+<p><strong>Reward:</strong></p>
+<p>$$ r_t = 16 \cdot \mathbb{1}[\text{goal reached}] - 2 \cdot \mathbb{1}[\text{wall contact}] - 0.1 + \gamma \Phi(s_{t+1}) - \Phi(s_t), \qquad \Phi(s) = -0.02\, d(s) $$</p>
+<p>The last two terms are potential-based shaping on the Euclidean distance $d$ to the goal: they give a dense signal at every step, and provably do not change the optimal policy [20] ($\gamma$ here is the discount factor, not the steering angle).</p>
+<p><strong>Tested models</strong> (all single-file implementations in the style of CleanRL [21]):</p>
+<ul>
+<li>
+<strong>DQN</strong> [22] (with Double Q-learning [23]) on 12 primitives (±2.5 or ±5 px, straight or ±45°) + A* waypoints, 1M steps</li>
+<li>
+<strong>PPO</strong> [24] residual, 1M steps</li>
+<li>
+<strong>SAC</strong> [25] residual [26, 27], 400k steps</li>
+<li>
+<strong>SAC residual + wheel shift:</strong> a constant 8° steering bias from step 40k on, 100k steps</li>
+<li>
+<strong>Dyna-SAC residual</strong>, 100k steps (see below)</li>
+<li>
+<strong>Dyna-SAC residual + MPC 2</strong>, 100k steps</li>
+<li>
+<strong>Dyna-SAC residual + wheel shift:</strong> the same 8° bias from step 40k on, 100k steps</li>
+</ul>
+<p><strong>Dyna-SAC</strong> follows the Dyna framework [2, 28] from the DYNA section of part one, with SAC as the learner. The world model is a small network that predicts, from the observation and the command sent to the wheels, the robot's pose change, whether the move ends in a wall contact, and the reward. Everything else is known: the map, the A* path and the follower, so an imagined next observation is computed exactly at the imagined pose. That split is realistic, since a deployed robot has its map, while its own motion (floor, tyres, load) is what keeps changing. Every SAC batch is half real transitions (direct RL) and half imagined ones (indirect RL). An imagined transition starts from a real replay state, takes the current policy's action and makes one step in the model, so model errors cannot compound over long rollouts [29]. This is background planning. The <strong>MPC 2</strong> variant adds decision-time planning: at each step, 32 candidate first actions (the policy's mean, the plain follower and 30 samples from the policy) are each rolled out 2 steps in the model and scored by their imagined rewards plus the learned Q-value at the end; the best one is executed.</p>
+<h4 id="results">Results</h4>
+<p>All models are evaluated on the same 200 episodes, each with the same map, start, goal and floor noise for every model, once on the training maps and once on 8 maps never seen in training. The policies act deterministically (except the MPC candidates). Each method was trained with one seed, so with 200 episodes, 1 % is 2 episodes, and differences of 1-2 % in success are within noise. Figure 25 shows some of these episodes, and Table 1 the averaged results.</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/gif/compare.gif"><br>
+Figure 25: Four evaluation episodes for the baseline and five trained agents, each robot starting from the same pose. In the last episode, every robot has a worn wheel (8° steering bias): the baseline needs 95 steps and 13 wall contacts, while all learned policies reach the goal in 40 to 47 steps without one.
+</center>
+
+<p>Table 1: Evaluation on 200 episodes, training maps / unseen maps. Steps are averaged over successful episodes; "path" is the driven length over the straight-line distance. Bold marks the best value in each column.</p>
+<table>
+<thead><tr>
+<th>policy</th>
+<th>success</th>
+<th>steps to goal</th>
+<th>wall contacts</th>
+<th>path</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>baseline (lattice + A* + follower)</td>
+<td>96.5 % / 98.0 %</td>
+<td>39.0 / 37.7</td>
+<td>8.38 / 4.76</td>
+<td>1.31 / 1.36</td>
+</tr>
+<tr>
+<td>DQN, 12 primitives, 1M steps</td>
+<td>94.5 % / 95.0 %</td>
+<td>36.1 / 37.8</td>
+<td>6.79 / 7.38</td>
+<td>1.41 / 1.55</td>
+</tr>
+<tr>
+<td>PPO residual, 1M steps</td>
+<td>96.0 % / 94.5 %</td>
+<td>34.2 / 33.0</td>
+<td>2.67 / 10.61</td>
+<td>1.39 / 1.41</td>
+</tr>
+<tr>
+<td>SAC residual, 400k steps</td>
+<td>97.0 % / <strong>99.0 %</strong>
+</td>
+<td>
+<strong>30.7</strong> / 30.5</td>
+<td>5.62 / 1.94</td>
+<td>1.30 / 1.35</td>
+</tr>
+<tr>
+<td>Dyna-SAC residual, 100k steps</td>
+<td>96.5 % / <strong>99.0 %</strong>
+</td>
+<td>31.2 / 30.8</td>
+<td>5.06 / <strong>1.20</strong>
+</td>
+<td>
+<strong>1.29</strong> / 1.35</td>
+</tr>
+<tr>
+<td>Dyna-SAC residual + MPC 2, 100k steps</td>
+<td>
+<strong>98.5 %</strong> / 97.5 %</td>
+<td>31.0 / <strong>29.8</strong>
+</td>
+<td>
+<strong>2.42</strong> / 6.09</td>
+<td>
+<strong>1.29</strong> / <strong>1.33</strong>
+</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Finding 1:</strong> At least one RL model outperformed the baseline on the unseen maps in every metric: in success rate (SAC residual and Dyna-SAC, 99.0 % vs. 98.0 %), in wall contacts (Dyna-SAC, 1.20 vs. 4.76 per episode), in the number of steps (SAC residual is about 20 % faster: 30.5 vs. 37.7 steps) and in path length (Dyna-SAC + MPC 2, 1.33 vs. 1.36). The gain in success is small (2 episodes out of 200); the clear gains are speed and wall contacts. The best values all came from residual agents: correcting a working controller is easier to learn than replacing it.</p>
+</blockquote>
+<p>Decision-time planning (MPC 2) did not pay off consistently: it was the best policy on the training maps, but not on the unseen ones, and it makes every step 17 times slower (17 ms instead of 1 ms).</p>
+<center>
+<br><img width="100%" src="../../images/mbrl/learning_speed.png"><br>
+Figure 26: Learning speed on the training episodes: mean return, steps and wall contacts per episode over the real environment steps (mean per 5k steps, smoothed over 25k). All agents learn from step 5k on; before that (shaded) they drive the follower plus noise.
+</center>
+
+<blockquote>
+<p><strong>Finding 2:</strong> Model-based RL (Dyna-SAC) reached the same performance as model-free SAC in the three metrics with a quarter of the real samples (100k vs. 400k real steps). From 15k steps on, its training episodes already have a higher return, fewer steps and fewer wall contacts than SAC's average at the end of its first 100k (80-100k). Figure 26 shows this learning speed. 100k steps is still quite a lot, but the ratio is a great leap for environments where real samples are hard to collect (in our case, the simulation itself). The price is computation: imagining half of every batch makes each real step about 7 times slower to train (28 vs. 205 steps per second), so Dyna-SAC's 100k steps took about an hour, nearly twice as long as SAC's 400k (about 33 minutes). The trade only pays off when real steps cost more than computation, as on a real robot.</p>
+</blockquote>
+<h5 id="testing-worn-wheel-bias">Testing worn wheel bias</h5>
+<p>To simulate a special case where the robot's wheel has a steering bias (a bent or worn wheel, or a misaligned servo), we add a constant offset to the steering angle that moves the robot. The robot cannot measure it: its steering reading does not include the offset, so it can only notice the bias from how it actually moves. We trained SAC residual and Dyna-SAC residual with this bias inserted mid-training (8° from step 40k on), then evaluated them, all the other models and the baseline with two biases: 8° and 20° (Table 2).</p>
+<p>Table 2: Evaluation with a steering bias on the training maps: success / wall contacts per episode. Only the two "shifted" models ever drove the biased robot.</p>
+<table>
+<thead><tr>
+<th>policy</th>
+<th>8°</th>
+<th>20°</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>baseline (lattice + A* + follower)</td>
+<td>89.0 % / 25.2</td>
+<td>64.5 % / 50.3</td>
+</tr>
+<tr>
+<td>DQN, 12 primitives, 1M</td>
+<td>92.5 % / 14.6</td>
+<td>52.5 % / 72.5</td>
+</tr>
+<tr>
+<td>PPO residual, 1M</td>
+<td>95.0 % / 7.8</td>
+<td>66.0 % / <strong>34.7</strong>
+</td>
+</tr>
+<tr>
+<td>SAC residual, 400k</td>
+<td>94.0 % / 11.4</td>
+<td>59.0 % / 62.0</td>
+</tr>
+<tr>
+<td>Dyna-SAC residual, 100k</td>
+<td>93.0 % / 10.5</td>
+<td>54.0 % / 54.7</td>
+</tr>
+<tr>
+<td>Dyna-SAC residual + MPC 2, 100k</td>
+<td>93.5 % / 14.7</td>
+<td>59.0 % / 68.5</td>
+</tr>
+<tr>
+<td>SAC residual, shifted to 8° at 40k</td>
+<td>96.5 % / 7.1</td>
+<td>
+<strong>71.5 %</strong> / 42.7</td>
+</tr>
+<tr>
+<td>Dyna-SAC residual, shifted to 8° at 40k</td>
+<td>
+<strong>97.0 %</strong> / <strong>5.0</strong>
+</td>
+<td>62.0 % / 46.5</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Finding 3:</strong> The RL models were able to adapt to the changed robot when they trained on it: with the 8° bias, both shifted models reach 96.5-97.0 %, against 89.0 % for the baseline and 92.5-95.0 % for the models that never saw it, and they still drive the original robot as well as before (97.0 % for SAC and 98.5 % for Dyna-SAC on the training maps without the bias). The shifted SAC residual also handled the higher bias of 20° better than the baseline (71.5 % vs. 64.5 %), despite the drop in performance for everyone. The shifted Dyna-SAC did not (62.0 %).</p>
+</blockquote>
+<h2 id="final-conclusion">Final Conclusion</h2>
+<p>In this example, RL did not replace the classical planner; it improved it. The A* plan on the lattice still provides the global structure, and a residual agent learned a bounded correction to the local controller. With that, the robot reached its goals about 20 % faster, with fewer wall contacts, on maps it had never seen, and it could adapt to a robot whose wheel changed, something a hand-tuned controller cannot do without being re-tuned by hand. Learning the correction was also easier than learning the whole controller: the SAC-based residual agents did better than DQN, which drives the motion primitives itself, with less training (100-400k vs. 1M steps).</p>
+<p>The model-based variant added sample efficiency on top: Dyna-SAC matched SAC's final performance with a quarter of the real interactions. The key was to learn only what is uncertain, the robot's own motion, and to keep what is known (the map, the plan, the follower and the reward's structure) exact, and to imagine only one step ahead from real states. The costs were more computation per real step, and decision-time planning (MPC) that did not pay for its 17-fold slowdown. This is the trade-off MBRL offers in general [1, 3]: computation instead of real experience, which is worth it whenever experience is the expensive part, as it is for a real robot.</p>
+<h2 id="deep-into-references">Deep into References</h2>
+<ul>
+<li>
+<strong>Peter Corke - Robotics, Vision and Control (3rd ed., Python edition)</strong> [16]: a practical, code-first textbook that covers mobile robot navigation (Braitenberg vehicles, bug algorithms, distance transforms, D*, PRM, lattices, RRT) with the Robotics Toolbox for Python. Read the navigation chapters with the toolbox open and rerun the examples; it is the fastest way to get the methods of this post working.</li>
+<li>
+<strong>Steven LaValle - Planning Algorithms</strong> [30]: the theoretical reference on motion planning: configuration spaces, discrete and sampling-based planning (PRM, RRT), differential constraints and planning under uncertainty. It is freely available online and best used as a reference: read the chapter of the method you need rather than cover to cover.</li>
+<li>
+<strong>PythonRobotics</strong> [31]: a large collection of short, readable Python implementations of localization, mapping, path planning (A*, D*, RRT, state lattices, Dubins paths) and path tracking, each with an animation. Good for seeing an algorithm work in minutes. A future project of mine is an RL interface for its existing planners and controllers, so that learned agents like the ones above can be tested on the same tasks.</li>
+<li>
+<strong>OMPL, the Open Motion Planning Library (C++)</strong> [32]: the standard library of sampling-based planners (PRM, RRT, RRT*, KPIECE and many more) behind one abstract interface. The user provides the state space and the collision checker, OMPL provides the planners, so it fits any robot; it is the planning engine behind MoveIt in ROS and has Python bindings. Start with its tutorials and its benchmarking tool.</li>
+<li>
+<strong>SBPL, the Search-Based Planning Library</strong> [17]: graph-search planners (ARA*, AD*, R*) on lattices of motion primitives over $(x, y, \theta)$, the same lattice idea as our baseline, from Maxim Likhachev's lab at CMU. It includes scripts to generate motion primitives and examples; read it to see anytime and incremental search on lattices.</li>
+</ul>
+<p><em>All images are generated by author, unless otherwise stated.</em></p>
+<p>Let's connect: <a href="https://github.com/engyasin">Github</a> | <a href="https://medium.com/@mryasinusif">Medium</a> | <a href="https://www.linkedin.com/in/engyasinyousif/?originalSubdomain=de">LinkedIn</a> | <a href="https://x.com/YasinYousif001">X</a></p>
+<h2 id="references">References</h2>
+<p>[1] Murphy, K. P. (2025). <em>Reinforcement learning: An overview</em> (arXiv:2412.05265). arXiv. <a href="https://arxiv.org/abs/2412.05265">https://arxiv.org/abs/2412.05265</a></p>
+<p>[2] Sutton, R. S., &amp; Barto, A. G. (2018). <em>Reinforcement learning: An introduction</em> (2nd ed.). MIT Press.</p>
+<p>[3] Moerland, T. M., Broekens, J., Plaat, A., &amp; Jonker, C. M. (2023). Model-based reinforcement learning: A survey. <em>Foundations and Trends in Machine Learning, 16</em>(1), 1–118. <a href="https://doi.org/10.1561/2200000086">https://doi.org/10.1561/2200000086</a></p>
+<p>[4] Schrittwieser, J., Antonoglou, I., Hubert, T., Simonyan, K., Sifre, L., Schmitt, S., Guez, A., Lockhart, E., Hassabis, D., Graepel, T., Lillicrap, T., &amp; Silver, D. (2020). Mastering Atari, Go, chess and shogi by planning with a learned model. <em>Nature, 588</em>(7839), 604–609. <a href="https://doi.org/10.1038/s41586-020-03051-4">https://doi.org/10.1038/s41586-020-03051-4</a></p>
+<p>[5] Coulom, R. (2007). Efficient selectivity and backup operators in Monte-Carlo tree search. In H. J. van den Herik, P. Ciancarini, &amp; H. H. L. M. Donkers (Eds.), <em>Computers and Games (CG 2006)</em> (pp. 72–83). Springer. <a href="https://doi.org/10.1007/978-3-540-75538-8_7">https://doi.org/10.1007/978-3-540-75538-8_7</a></p>
+<p>[6] Kocsis, L., &amp; Szepesvári, C. (2006). Bandit based Monte-Carlo planning. In J. Fürnkranz, T. Scheffer, &amp; M. Spiliopoulou (Eds.), <em>Machine Learning: ECML 2006</em> (pp. 282–293). Springer. <a href="https://doi.org/10.1007/11871842_29">https://doi.org/10.1007/11871842_29</a></p>
+<p>[7] Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., van den Driessche, G., Schrittwieser, J., Antonoglou, I., Panneershelvam, V., Lanctot, M., Dieleman, S., Grewe, D., Nham, J., Kalchbrenner, N., Sutskever, I., Lillicrap, T., Leach, M., Kavukcuoglu, K., Graepel, T., &amp; Hassabis, D. (2016). Mastering the game of Go with deep neural networks and tree search. <em>Nature, 529</em>(7587), 484–489. <a href="https://doi.org/10.1038/nature16961">https://doi.org/10.1038/nature16961</a></p>
+<p>[8] Silver, D., Schrittwieser, J., Simonyan, K., Antonoglou, I., Huang, A., Guez, A., Hubert, T., Baker, L., Lai, M., Bolton, A., Chen, Y., Lillicrap, T., Hui, F., Sifre, L., van den Driessche, G., Graepel, T., &amp; Hassabis, D. (2017). Mastering the game of Go without human knowledge. <em>Nature, 550</em>(7676), 354–359. <a href="https://doi.org/10.1038/nature24270">https://doi.org/10.1038/nature24270</a></p>
+<p>[9] Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., Lanctot, M., Sifre, L., Kumaran, D., Graepel, T., Lillicrap, T., Simonyan, K., &amp; Hassabis, D. (2018). A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play. <em>Science, 362</em>(6419), 1140–1144. <a href="https://doi.org/10.1126/science.aar6404">https://doi.org/10.1126/science.aar6404</a></p>
+<p>[10] Bertsekas, D. P. (2022). <em>Lessons from AlphaZero for optimal, model predictive, and adaptive control</em>. Athena Scientific.</p>
+<p>[11] Deisenroth, M. P., &amp; Rasmussen, C. E. (2011). PILCO: A model-based and data-efficient approach to policy search. In <em>Proceedings of the 28th International Conference on Machine Learning (ICML)</em> (pp. 465–472). Omnipress.</p>
+<p>[12] Chua, K., Calandra, R., McAllister, R., &amp; Levine, S. (2018). Deep reinforcement learning in a handful of trials using probabilistic dynamics models. In <em>Advances in Neural Information Processing Systems 31</em> (pp. 4754–4765). <a href="https://arxiv.org/abs/1805.12114">https://arxiv.org/abs/1805.12114</a></p>
+<p>[13] Ha, D., &amp; Schmidhuber, J. (2018). Recurrent world models facilitate policy evolution. In <em>Advances in Neural Information Processing Systems 31</em> (pp. 2450–2462). <a href="https://arxiv.org/abs/1809.01999">https://arxiv.org/abs/1809.01999</a></p>
+<p>[14] Hafner, D., Pasukonis, J., Ba, J., &amp; Lillicrap, T. (2023). <em>Mastering diverse domains through world models</em> (arXiv:2301.04104). arXiv. <a href="https://arxiv.org/abs/2301.04104">https://arxiv.org/abs/2301.04104</a></p>
+<p>[15] Braitenberg, V. (1984). <em>Vehicles: Experiments in synthetic psychology</em>. MIT Press.</p>
+<p>[16] Corke, P. (2023). <em>Robotics, vision and control: Fundamental algorithms in Python</em> (3rd ed.). Springer.</p>
+<p>[17] Likhachev, M. (n.d.). <em>SBPL: Search-based planning library</em> [Computer software]. GitHub. <a href="https://github.com/sbpl/sbpl">https://github.com/sbpl/sbpl</a></p>
+<p>[18] Pivtoraiko, M., Knepper, R. A., &amp; Kelly, A. (2009). Differentially constrained mobile robot motion planning in state lattices. <em>Journal of Field Robotics, 26</em>(3), 308–333.</p>
+<p>[19] Hart, P. E., Nilsson, N. J., &amp; Raphael, B. (1968). A formal basis for the heuristic determination of minimum cost paths. <em>IEEE Transactions on Systems Science and Cybernetics, 4</em>(2), 100–107.</p>
+<p>[20] Ng, A. Y., Harada, D., &amp; Russell, S. (1999). Policy invariance under reward transformations: Theory and application to reward shaping. In <em>Proceedings of the Sixteenth International Conference on Machine Learning</em> (pp. 278–287). Morgan Kaufmann.</p>
+<p>[21] Huang, S., Dossa, R. F. J., Ye, C., Braga, J., Chakraborty, D., Mehta, K., &amp; Araújo, J. G. M. (2022). CleanRL: High-quality single-file implementations of deep reinforcement learning algorithms. <em>Journal of Machine Learning Research, 23</em>(274), 1–18.</p>
+<p>[22] Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., Graves, A., Riedmiller, M., Fidjeland, A. K., Ostrovski, G., Petersen, S., Beattie, C., Sadik, A., Antonoglou, I., King, H., Kumaran, D., Wierstra, D., Legg, S., &amp; Hassabis, D. (2015). Human-level control through deep reinforcement learning. <em>Nature, 518</em>(7540), 529–533.</p>
+<p>[23] van Hasselt, H., Guez, A., &amp; Silver, D. (2016). Deep reinforcement learning with double Q-learning. In <em>Proceedings of the AAAI Conference on Artificial Intelligence, 30</em>(1), 2094–2100.</p>
+<p>[24] Schulman, J., Wolski, F., Dhariwal, P., Radford, A., &amp; Klimov, O. (2017). <em>Proximal policy optimization algorithms</em> (arXiv:1707.06347). arXiv.</p>
+<p>[25] Haarnoja, T., Zhou, A., Abbeel, P., &amp; Levine, S. (2018). Soft actor-critic: Off-policy maximum entropy deep reinforcement learning with a stochastic actor. In <em>Proceedings of the 35th International Conference on Machine Learning</em> (pp. 1861–1870). PMLR.</p>
+<p>[26] Johannink, T., Bahl, S., Nair, A., Luo, J., Kumar, A., Loskyll, M., Ojea, J. A., Solowjow, E., &amp; Levine, S. (2019). Residual reinforcement learning for robot control. In <em>2019 International Conference on Robotics and Automation (ICRA)</em> (pp. 6023–6029). IEEE.</p>
+<p>[27] Silver, T., Allen, K., Tenenbaum, J., &amp; Kaelbling, L. (2018). <em>Residual policy learning</em> (arXiv:1812.06298). arXiv.</p>
+<p>[28] Sutton, R. S. (1991). Dyna, an integrated architecture for learning, planning, and reacting. <em>ACM SIGART Bulletin, 2</em>(4), 160–163.</p>
+<p>[29] Janner, M., Fu, J., Zhang, M., &amp; Levine, S. (2019). When to trust your model: Model-based policy optimization. In <em>Advances in Neural Information Processing Systems 32</em>.</p>
+<p>[30] LaValle, S. M. (2006). <em>Planning algorithms</em>. Cambridge University Press.</p>
+<p>[31] Sakai, A., Ingram, D., Dinius, J., Chawla, K., Raffin, A., &amp; Paques, A. (2018). <em>PythonRobotics: A Python code collection of robotics algorithms</em> (arXiv:1808.10703). arXiv.</p>
+<p>[32] Şucan, I. A., Moll, M., &amp; Kavraki, L. E. (2012). The Open Motion Planning Library. <em>IEEE Robotics &amp; Automation Magazine, 19</em>(4), 72–82.</p>
     </div>
-    <aside class="postpromonav"><nav></nav></aside><script src="https://cdn.jsdelivr.net/npm/katex@0.10.2/dist/katex.min.js" integrity="sha384-9Nhn55MVVN0/4OFx7EE5kpFBPsEMZxKTCnA+4fqDmg12eCTqGi6+BB2LjY8brQxJ" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.10.2/dist/contrib/auto-render.min.js" integrity="sha384-kWPLUVMOks5AQFrykwIup5lo0m3iMkkHrD0uJ4H5cjeGihAutqP0yW0J6dpFiVkI" crossorigin="anonymous"></script><script>
+    <aside class="postpromonav"><nav><ul class="pager hidden-print">
+<li class="previous">
+                <a href="../a-8-months-study-plan-to-prepare-for-robot-learning-engineer-position/" rel="prev" title="Skill-Set and Study Plan for Robot Learning Career">Previous post</a>
+            </li>
+        </ul></nav></aside><script src="https://cdn.jsdelivr.net/npm/katex@0.10.2/dist/katex.min.js" integrity="sha384-9Nhn55MVVN0/4OFx7EE5kpFBPsEMZxKTCnA+4fqDmg12eCTqGi6+BB2LjY8brQxJ" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.10.2/dist/contrib/auto-render.min.js" integrity="sha384-kWPLUVMOks5AQFrykwIup5lo0m3iMkkHrD0uJ4H5cjeGihAutqP0yW0J6dpFiVkI" crossorigin="anonymous"></script><script>
                 renderMathInElement(document.body,
                     {
                         
